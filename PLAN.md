@@ -9,7 +9,7 @@ Källa: Figma-filen **portfolio**, sidan *Startpage*
 | Fråga | Beslut |
 |---|---|
 | Omfattning | Bara Startsida_vs2 som one-pager. About, Contact och CV i menyn är ankarlänkar. |
-| Innehåll | Text och bilder exporteras från Figma som de är nu (lorem ipsum och exempelbilder). |
+| Innehåll | Text och bilder exporteras från Figma som de är nu. Desktop har riktiga bilder, texterna är fortfarande lorem ipsum. |
 | Teknik | Bara HTML och CSS, utan JavaScript. |
 | Repo | Git-repo i mappen "min portfolio". Commit efter planen och efter varje steg. |
 | Responsivitet | Mobile first. Brytpunkt mot desktop-layouten, och mellanstorlekar skalar flytande. |
@@ -54,9 +54,11 @@ Varje steg avslutas med en commit och en avstämning med dig.
    - Filstruktur, CSS-reset och designtokens som custom properties.
    - `@font-face` för typsnitten och typografiklasser.
    - Hämta mobilvärden för typografi och spacing från Figma.
-2. **Assets**
+2. **Assets** – klart (1x)
    - Exportera alla galleri- och CV-bilder samt loggan från Figma till `images/`, i rätt format och med `srcset` för 1x och 2x.
    - Lägga in typsnittsfilerna i `fonts/`.
+   - Gjort: 17 galleribilder (`gallery-01`–`09` vänster kolumn, `10`–`17` höger), `cv-portrait`, `cv-wide` och `contact-illustration`.
+     De är utskurna ur Figmas rendering i exakt slotstorlek, i 1x (384 px breda i galleriet). 2x-versioner läggs till när figma.com är nåbart eller när originalfilerna finns.
 3. **HTML-struktur**
    - Semantisk markup för alla sektioner: `header`, `nav`, projektlista som `ol`/`table`, galleri, CV och kontakt.
    - Ingen layout ännu, så att innehåll och ordning kan granskas först.
@@ -79,7 +81,8 @@ Varje steg avslutas med en commit och en avstämning med dig.
 
 1. **Typsnitt:** PP Neue Machina är ett kommersiellt typsnitt från Pangram Pangram. Har du licens och typsnittsfilerna (woff2/otf)? IBM Plex Sans är fritt och kan självhostas.
 2. **Mobil Contact:** rubriken i mobilframens kontaktsektion är "CV". Ska det stå "Contact"?
-3. **Mobilgalleriet** visar samma bild två och två, och i en annan ordning än på desktop. Är det avsiktligt, eller ska galleriet ha samma bilder och ordning som desktop?
+3. **Mobilgalleriet** har fortfarande exempelbilderna. Antagande: mobil visar samma bilder och ordning som desktop, i två kolumner.
 4. **Vänsterkolumnen på desktop:** ska den vara sticky, dvs. ligga kvar när man scrollar galleriet, eller scrolla med sidan?
 5. **Projektlistan:** ska raderna vara länkar (till framtida case-sidor) eller bara text i den här versionen?
 6. **Loggan** är en grå platshållare. Ska den vara kvar tills vidare?
+7. **Bilder som inte fyller sin ram i Figma:** gallery-02 (kläderna), gallery-08 (vinylen) och gallery-10 (Svinnbra recept) har vita kanter inom sin ram. Är det avsiktligt?
