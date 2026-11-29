@@ -32,7 +32,9 @@ Källa: Figma-filen **portfolio**, sidan *Startpage*
 | List_text | IBM Plex Sans 12 | `--text-list` (lh 1) |
 
 Typsnitt: **PP Neue Machina Inktrap Regular** för rubriker, brödtext och länkar, och **IBM Plex Sans Regular** för projektlistan.
-Mobilvärdena hämtas från mobilframen i steg 2.
+Mobilvärden (375): grid/margin 16, grid/gap 16, text/body 16, text/link 16, text/subheading 24, text/link-lg 40.
+Tokens skalar linjärt med `clamp()` mellan 375 och 1440, så de stämmer exakt vid båda designbredderna.
+PP Neue Machina ligger självhostad som woff i `fonts/`. IBM Plex Sans laddas tills vidare från Google Fonts.
 
 ## Sidans struktur
 
@@ -48,7 +50,7 @@ Mobilvärdena hämtas från mobilframen i steg 2.
 
 Varje steg avslutas med en commit och en avstämning med dig.
 
-1. **Grund och tokens**
+1. **Grund och tokens** – klart
    - Filstruktur, CSS-reset och designtokens som custom properties.
    - `@font-face` för typsnitten och typografiklasser.
    - Hämta mobilvärden för typografi och spacing från Figma.
