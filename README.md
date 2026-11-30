@@ -36,3 +36,10 @@ ffmpeg -i original/fil.mov -an -c:v libx264 -preset medium -pix_fmt yuv420p -mov
 ```
 
 Stora GIF:ar görs om till MP4 på samma sätt (med `fps=10`), eftersom det blir många gånger mindre filer.
+
+GIF:ar som visas med ett annat utsnitt i Figma renderas med `tools/render-gif.py`. Skriptet lägger GIF:en på Figmas grå (#EBEBEB) med samma beskärning som i Figma (Crop-transformen eller Fill), i rutans exakta storlek. Videon börjar på den bildruta som matchar startbilden:
+
+```
+python3 tools/render-gif.py images/media/original/tusenmoder.gif images/gallery/tusenmoder.jpg images/media/tusenmoder.mp4 "crop:1.2929,-0.1464,1,0"
+python3 tools/render-gif.py images/media/original/balans-uppslag.gif images/gallery/balans-uppslag.jpg images/media/balans-uppslag.mp4 fill
+```
