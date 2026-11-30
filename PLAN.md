@@ -93,7 +93,7 @@ Varje steg avslutas med en commit och en avstämning med dig.
 
 ## Uppdatering: ny design med Case-filter
 
-- Menyn är nu CV, Contact och Case. Case öppnar en filterrad (All projects, Digital design, Textile, Publications) som byter galleri. Byggt utan JavaScript med checkbox, radioknappar och `:has()`.
-- Fyra gallerier enligt Figma-komponenten image_gallery (Desktop, Digital Design, Textile, Publications). 25 unika bilder i `images/gallery/`, 672 px breda.
+- Menyn är nu CV, Contact och Case. Case öppnar en filterrad (All projects, Digital design, Textile, Printed matter) som byter galleri. Byggt utan JavaScript med checkbox, radioknappar och `:has()`.
+- Fyra gallerier enligt Figma-komponenten image_gallery (Desktop, Digital Design, Textile, Publications – på sajten heter den Printed matter). 25 unika bilder i `images/gallery/`, 672 px breda.
 - Projektlistan har 15 riktiga projekt. Ny CV-text, Education, Tools, Experience och Hobbies, och Contact med e-post och Instagram.
 - Mobilens CV i Figma har fortfarande gamla platshållare. Innehållet följer desktop: Education och Experience i full bredd, Tools och Hobbies bredvid varandra.

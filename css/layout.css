@@ -85,7 +85,7 @@ html {
   transform: scaleY(-1);
 }
 
-/* Filter: All projects, Digital design, Textile, Publications */
+/* Filter: All projects, Digital design, Textile, Printed matter */
 .case-filter {
   grid-area: filter;
   display: none;
@@ -146,13 +146,13 @@ html {
 
 body:has(#filter-digital:checked) .gallery__set--all,
 body:has(#filter-textile:checked) .gallery__set--all,
-body:has(#filter-publications:checked) .gallery__set--all {
+body:has(#filter-printed-matter:checked) .gallery__set--all {
   display: none;
 }
 
 body:has(#filter-digital:checked) .gallery__set--digital,
 body:has(#filter-textile:checked) .gallery__set--textile,
-body:has(#filter-publications:checked) .gallery__set--publications {
+body:has(#filter-printed-matter:checked) .gallery__set--printed-matter {
   display: block;
 }
 

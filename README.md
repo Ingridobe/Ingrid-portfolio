@@ -24,9 +24,9 @@ Lägg filerna i `images/media/` med exakt dessa namn. Saknas en fil visas stillb
 | `svinnbra-recept.mp4` | Svinnbra Recept (All projects, Digital design) |
 | `goteborg-stad.mp4` | Stadssiluetten, Familjehem Göteborg Stad (All projects, Digital design) |
 | `hand-tyg.mp4` | Handen på det vita tyget (All projects, Textile) |
-| `tusenmoder.mp4` (från GIF) | Tusenmoder-etiketten (All projects, Publications) |
-| `balans-uppslag.mp4` (från GIF) | Uppslaget Balans (Publications) |
-| `skynda-langsamt-hafte.mp4` (från GIF) | Häftet Skynda långsamt (Publications) |
+| `tusenmoder.mp4` (från GIF) | Tusenmoder-etiketten (All projects, Printed matter) |
+| `balans-uppslag.mp4` (från GIF) | Uppslaget Balans (Printed matter) |
+| `skynda-langsamt-hafte.mp4` (från GIF) | Häftet Skynda långsamt (Printed matter) |
 | `fropasar-ivl.gif` | Hover-bilden för Fröpåsar, IVL i projektlistan |
 
 Originalfilerna ligger i `images/media/original/` (ignoreras av git). Webbversionerna är gjorda med ffmpeg:
