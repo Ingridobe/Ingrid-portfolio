@@ -43,3 +43,7 @@ GIF:ar som visas med ett annat utsnitt i Figma renderas med `tools/render-gif.py
 python3 tools/render-gif.py images/media/original/tusenmoder.gif images/gallery/tusenmoder.jpg images/media/tusenmoder.mp4 "crop:1.2929,-0.1464,1,0"
 python3 tools/render-gif.py images/media/original/balans-uppslag.gif images/gallery/balans-uppslag.jpg images/media/balans-uppslag.mp4 fill
 ```
+
+## Cache
+
+CSS- och JS-filerna länkas med ett versionsnummer i `index.html`, till exempel `css/layout.css?v=20261130`. Ändra numret (dagens datum) när CSS eller JS ändras, så hämtar besökarnas webbläsare de nya filerna direkt i stället för gamla sparade kopior.
