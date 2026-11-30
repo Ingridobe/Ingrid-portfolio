@@ -9,6 +9,13 @@ html {
   scroll-padding-top: 14.5rem;
 }
 
+/* Mjuk scroll till About, Contact och projekten – inte för den som valt reducerad rörelse */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 /* ---------- Header ---------- */
 
 .site-header {

@@ -72,10 +72,10 @@ Varje steg avslutas med en commit och en avstämning med dig.
    - Kontroll på 768 och 1024.
    - Gjort: testat 320–2560 px utan horisontell scroll. Brytpunkt till desktop vid 1024 px (64em).
      Över 1440 px centreras layouten i 1440 px. Headern på mobil är inte sticky på låga skärmar (under 500 px höjd).
-7. **Detaljer och tillgänglighet**
+7. **Detaljer och tillgänglighet** – klart
    - Hover- och fokuslägen, smooth scroll till ankare och alt-texter.
    - Kontrast, `prefers-reduced-motion` och HTML-validering.
-8. **Verifiering mot Figma**
+8. **Verifiering mot Figma** – klart
    - Skärmdumpar av sajten vid 375 och 1440 jämförs sida vid sida med Figma-renderingen.
    - Alla avvikelser rättas.
 
@@ -97,3 +97,12 @@ Varje steg avslutas med en commit och en avstämning med dig.
 - Fyra gallerier enligt Figma-komponenten image_gallery (Desktop, Digital Design, Textile, Publications – på sajten heter den Printed matter). 25 unika bilder i `images/gallery/`, 672 px breda.
 - Projektlistan har 15 riktiga projekt. Ny CV-text, Education, Tools, Experience och Hobbies, och Contact med e-post och Instagram.
 - Mobilens CV i Figma har fortfarande gamla platshållare. Innehållet följer desktop: Education och Experience i full bredd, Tools och Hobbies bredvid varandra.
+
+## Status 1 december
+
+- Steg 1–8 klara. Sajten är publicerad på https://ingridobe.github.io/Ingrid-portfolio/
+- Tillgänglighet: engelska alt-texter, lang="en", fokusramar, skip-länk, tangentbordsnavigering testad, reducerad rörelse respekteras (videor, mjuk scroll).
+- Kontrast: filterlänkarnas grå #989898 har 2,9:1 mot vitt (krav 4,5:1). Förslag: #767676 (4,5:1). Väntar på beslut.
+- Sidtitel, beskrivning, delningsbild (Open Graph) och favicon tillagda.
+- Mobil jämförd med Figma: stämmer. Den tomma Tools_container i mobil-About i Figma är inte inbyggd.
+- Kvar/idéer: typsnitt (IBM Plex Sans i stället för PP Neue Machina), riktig logga, projektvyer för fler projekt, engelska projekttexter.
