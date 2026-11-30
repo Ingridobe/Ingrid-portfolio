@@ -1,12 +1,12 @@
 /*
   Layout – mobile first.
-  Basstilarna nedan följer mobilframen (375 px, node 183:4665).
-  Desktop (1440 px, node 183:2935) läggs till i en media query i steg 5.
+  Basstilarna följer mobilframen (375 px, node 183:4665).
+  Desktop (1440 px, node 183:2935) ligger i media queryn längre ner.
 */
 
 html {
-  /* Ankarlänkar ska inte hamna under den sticky headern */
-  scroll-padding-top: 12rem;
+  /* Ankarlänkar ska inte hamna under den sticky headern (232 px med Case öppen) */
+  scroll-padding-top: 14.5rem;
 }
 
 /* ---------- Header ---------- */
@@ -18,8 +18,9 @@ html {
   display: grid;
   grid-template-columns: var(--logo-size) minmax(0, 1fr);
   grid-template-areas:
-    "logo intro"
-    "nav  nav";
+    "logo   intro"
+    "nav    nav"
+    "filter filter";
   gap: var(--grid-gap);
   padding: var(--grid-gap);
   background-color: var(--color-bg);
@@ -58,6 +59,60 @@ html {
   white-space: nowrap;
 }
 
+.site-nav__link {
+  transition: color 0.15s ease;
+}
+
+.site-nav__link:hover {
+  color: var(--color-text-secondary);
+}
+
+/* Case – öppnar filtret (checkbox + label, ingen JavaScript) */
+.case-toggle__label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* 8 */
+  cursor: pointer;
+}
+
+.case-toggle__icon {
+  width: 1.03125rem;  /* 16,5 */
+  height: 0.5625rem;  /* 9 */
+  transition: transform 0.2s ease;
+}
+
+.case-toggle:checked + .case-toggle__label .case-toggle__icon {
+  transform: scaleY(-1);
+}
+
+/* Filter: All projects, Digital design, Textile, Publications */
+.case-filter {
+  grid-area: filter;
+  display: none;
+  justify-content: flex-end;
+  gap: var(--grid-gap);
+  margin: 0;
+  padding: calc(var(--grid-gap) * 0.375) 0; /* 6 på mobil, 12 på desktop */
+  border: 0;
+  min-width: 0;
+}
+
+.site-header:has(.case-toggle:checked) .case-filter {
+  display: flex;
+}
+
+.case-filter__label {
+  color: var(--color-text-tertiary);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.case-filter__label:hover,
+.case-filter__input:checked + .case-filter__label {
+  color: var(--color-text-secondary);
+}
+
 /* Projektlistan finns bara i desktopdesignen */
 .projects {
   display: none;
@@ -78,6 +133,27 @@ html {
 
 .gallery {
   padding: var(--grid-margin);
+}
+
+/* Ett galleri per kategori. "All projects" visas om inget annat är valt. */
+.gallery__set {
+  display: none;
+}
+
+.gallery__set--all {
+  display: block;
+}
+
+body:has(#filter-digital:checked) .gallery__set--all,
+body:has(#filter-textile:checked) .gallery__set--all,
+body:has(#filter-publications:checked) .gallery__set--all {
+  display: none;
+}
+
+body:has(#filter-digital:checked) .gallery__set--digital,
+body:has(#filter-textile:checked) .gallery__set--textile,
+body:has(#filter-publications:checked) .gallery__set--publications {
+  display: block;
 }
 
 .gallery__grid {
@@ -106,9 +182,6 @@ html {
 }
 
 .section__inner {
-  /* Textblocken har fast höjd i Figma (223 px på mobil) */
-  --text-block-min-height: 13.9375rem;
-
   display: grid;
   grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
   column-gap: var(--grid-gap);
@@ -148,7 +221,9 @@ html {
 .cv__text {
   grid-column: 1 / -1;
   grid-row: 3;
-  min-height: var(--text-block-min-height);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--text-body) * var(--leading-body)); /* en tom rad mellan styckena */
 }
 
 .cv__group {
@@ -163,15 +238,15 @@ html {
   gap: var(--space-list);
 }
 
-/* Mobil: Tools, Clients / Education, Hobbies */
-.cv__group--tools     { grid-column: 1 / span 6; grid-row: 4; }
-.cv__group--clients   { grid-column: 7 / span 6; grid-row: 4; }
-.cv__group--education { grid-column: 1 / span 6; grid-row: 5; }
-.cv__group--hobbies   { grid-column: 7 / span 6; grid-row: 5; }
+/* Mobil: Education och Experience i full bredd (långa rader), Tools och Hobbies bredvid varandra */
+.cv__group--education  { grid-column: 1 / -1;     grid-row: 4; }
+.cv__group--experience { grid-column: 1 / -1;     grid-row: 5; }
+.cv__group--tools      { grid-column: 1 / span 6; grid-row: 6; }
+.cv__group--hobbies    { grid-column: 7 / span 6; grid-row: 6; }
 
 .cv__wide {
   grid-column: 1 / -1;
-  grid-row: 6;
+  grid-row: 7;
   aspect-ratio: 6 / 4;
 }
 
@@ -182,15 +257,37 @@ html {
   grid-row: 1;
 }
 
-.contact__text {
+.contact__item {
   grid-column: 1 / -1;
+}
+
+.contact__item--email {
   grid-row: 2;
-  min-height: var(--text-block-min-height);
+}
+
+.contact__item--instagram {
+  grid-row: 3;
+}
+
+.contact__label--instagram {
+  display: block;
+}
+
+.contact__link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  text-decoration-color: transparent;
+  transition: text-decoration-color 0.15s ease;
+}
+
+.contact__link:hover {
+  text-decoration-color: currentColor;
 }
 
 .contact__illustration {
   grid-column: 1 / span 9;
-  grid-row: 3;
+  grid-row: 4;
   aspect-ratio: 6 / 4;
 }
 
@@ -219,9 +316,10 @@ html {
     margin-left: var(--grid-margin);
     overflow-y: auto;
     grid-template-columns: auto minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr;
+    grid-template-rows: auto auto auto 1fr;
     grid-template-areas:
       "logo     nav"
+      "filter   filter"
       "intro    intro"
       "projects projects";
     align-content: start;
@@ -237,7 +335,6 @@ html {
 
   .site-nav {
     justify-self: end;
-    margin-right: 0.1875rem; /* 3 – menyn slutar på 504 av 507 i Figma */
     border: 0;
   }
 
@@ -278,10 +375,13 @@ html {
 
   .project-list__title {
     margin-left: var(--project-gap);
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .project-list__category {
     margin-left: auto;
+    padding-left: 1rem;
   }
 
   /* ---------- Högerkolumn ---------- */
@@ -293,37 +393,47 @@ html {
 
   /* ---------- CV ---------- */
 
-  .section__inner {
-    --text-block-min-height: 15rem; /* 240 */
-  }
-
   .cv__title {
     grid-column: 1 / span 2;
   }
 
-  .cv__text {
-    grid-column: 1 / span 6;
-    grid-row: 2;
+  .cv__portrait {
+    grid-row: 1 / span 3;
   }
 
-  /* Desktop: Tools, Clients / Hobbies, Education */
-  .cv__group--tools     { grid-row: 3; }
-  .cv__group--clients   { grid-row: 3; }
-  .cv__group--hobbies   { grid-column: 1 / span 6; grid-row: 4; }
-  .cv__group--education { grid-column: 7 / span 6; grid-row: 4; }
+  .cv__text {
+    grid-row: 4;
+  }
+
+  /* Desktop: Education, Tools / Experience, Hobbies */
+  .cv__group--education  { grid-column: 1 / span 8; grid-row: 5; }
+  .cv__group--tools      { grid-column: 9 / span 4; grid-row: 5; }
+  .cv__group--experience { grid-column: 1 / span 8; grid-row: 6; }
+  .cv__group--hobbies    { grid-column: 9 / span 3; grid-row: 6; }
 
   .cv__wide {
-    grid-row: 5;
+    grid-row: 7;
   }
 
   /* ---------- Contact ---------- */
 
-  .contact__text {
-    min-height: 0;
+  .contact__item--email {
+    grid-column: 1 / span 6;
+    grid-row: 2;
+  }
+
+  .contact__item--instagram {
+    grid-column: 7 / span 6;
+    grid-row: 2;
+  }
+
+  .contact__label {
+    display: block;
   }
 
   .contact__illustration {
     grid-column: 1 / -1;
+    grid-row: 3;
   }
 }
 

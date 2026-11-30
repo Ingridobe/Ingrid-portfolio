@@ -15,8 +15,10 @@
   /* Färger */
   --color-bg: #ffffff;        /* background/primary */
   --color-border: #1d1c1a;    /* border/primary */
-  --color-text: #000000;
-  --color-placeholder: #d9d9d9;
+  --color-text: #1d1c1a;            /* text/primary */
+  --color-text-secondary: #484848;  /* text/secondary – hover och valt filter */
+  --color-text-tertiary: #989898;   /* text/tertiary – filterlänkar */
+  --color-placeholder: #cfcfcf;     /* background/secondary – loggan */
   --color-text-list: rgba(0, 0, 0, 0.89);
 
   /* Typsnitt */

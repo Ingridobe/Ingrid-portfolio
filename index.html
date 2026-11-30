@@ -26,171 +26,256 @@
 
     <nav class="site-nav" aria-label="Huvudmeny">
       <ul class="site-nav__list text-link" role="list">
-        <li><a class="site-nav__link" href="#about">About</a></li>
-        <li><a class="site-nav__link" href="#contact">Contact</a></li>
         <li><a class="site-nav__link" href="#cv">CV</a></li>
+        <li><a class="site-nav__link" href="#contact">Contact</a></li>
+        <li class="site-nav__case">
+          <input class="case-toggle visually-hidden" type="checkbox" id="case-toggle" aria-controls="case-filter">
+          <label class="case-toggle__label site-nav__link" for="case-toggle">Case <svg class="case-toggle__icon" viewBox="0 0 16.5 9" aria-hidden="true" focusable="false"><path d="M0.5 0.5 8.25 8.25 16 0.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></label>
+        </li>
       </ul>
     </nav>
 
-    <div class="intro" id="about">
+    <fieldset class="case-filter text-list" id="case-filter">
+      <legend class="visually-hidden">Visa projekt</legend>
+      <input class="case-filter__input visually-hidden" type="radio" name="case-filter" id="filter-all" value="all" checked>
+      <label class="case-filter__label" for="filter-all">All projects</label>
+      <input class="case-filter__input visually-hidden" type="radio" name="case-filter" id="filter-digital" value="digital">
+      <label class="case-filter__label" for="filter-digital">Digital design</label>
+      <input class="case-filter__input visually-hidden" type="radio" name="case-filter" id="filter-textile" value="textile">
+      <label class="case-filter__label" for="filter-textile">Textile</label>
+      <input class="case-filter__input visually-hidden" type="radio" name="case-filter" id="filter-publications" value="publications">
+      <label class="case-filter__label" for="filter-publications">Publications</label>
+    </fieldset>
+
+    <div class="intro" id="about" lang="en">
       <h1 class="visually-hidden">Ingrid Öberg – portfolio</h1>
-      <p class="intro__text text-body">Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra et etiam magna quam lacus integer mauris.</p>
+      <p class="intro__text text-body">I'm Ingrid Öberg, a digital designer based in Gothenburg, with a background in multi&shy;disciplinary design.</p>
     </div>
 
     <section class="projects" aria-labelledby="projects-title">
       <h2 class="visually-hidden" id="projects-title">Projekt</h2>
       <ul class="project-list text-list" role="list">
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2026</span>
+            <span class="project-list__title">SPÅR</span>
+            <span class="project-list__category">Landing Page</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2026</span>
+            <span class="project-list__title">Svinnbra Recept</span>
+            <span class="project-list__category">Appdesign</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2026</span>
+            <span class="project-list__title">Visual Arena</span>
+            <span class="project-list__category">Immersiv upplevelse</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2026</span>
+            <span class="project-list__title">Familjehem Göteborg Stad</span>
+            <span class="project-list__category">Animation</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2026</span>
+            <span class="project-list__title">Banditen</span>
+            <span class="project-list__category">Appdesign</span>
           </li>
           <li class="project-list__item">
             <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__title">Fröpåsar, IVL</span>
+            <span class="project-list__category">Förpackningsdesign</span>
           </li>
           <li class="project-list__item">
             <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__title">Skynda Långsamt 3.0</span>
+            <span class="project-list__category">Växtfärgning</span>
           </li>
           <li class="project-list__item">
             <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__title">Spillmaterial</span>
+            <span class="project-list__category">Examensarbete</span>
           </li>
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2024</span>
+            <span class="project-list__title">Skynda Långsamt 2.0</span>
+            <span class="project-list__category">Växtfärgning</span>
           </li>
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2024</span>
+            <span class="project-list__title">Skynda Långsamt</span>
+            <span class="project-list__category">Pasta design</span>
           </li>
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2024</span>
+            <span class="project-list__title">Strumpbyxor</span>
+            <span class="project-list__category">Publikation</span>
           </li>
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2023</span>
+            <span class="project-list__title">Cookies</span>
+            <span class="project-list__category">Installation, Arkivet</span>
           </li>
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2023</span>
+            <span class="project-list__title">Om det händer mig, kan det hända dig</span>
+            <span class="project-list__category">Utforskande, textilarbete</span>
           </li>
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2023</span>
+            <span class="project-list__title">Tusenmoder</span>
+            <span class="project-list__category">Typsnittsdesign</span>
           </li>
           <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
-          </li>
-          <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
-          </li>
-          <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
-          </li>
-          <li class="project-list__item">
-            <span class="project-list__year">2025</span>
-            <span class="project-list__title">27 Antennae</span>
-            <span class="project-list__category">Installation, Public Art</span>
+            <span class="project-list__year">2022</span>
+            <span class="project-list__title">Tadpoles</span>
+            <span class="project-list__category">Albumcover</span>
           </li>
       </ul>
     </section>
   </header>
 
   <main class="site-main" id="main">
-    <section class="gallery" aria-labelledby="gallery-title">
-      <h2 class="visually-hidden" id="gallery-title">Galleri</h2>
-      <div class="gallery__grid">
-        <ul class="gallery__column" role="list">
-          <li class="gallery__item"><img src="images/gallery-01.jpg" alt="Vas med rosa blommor på en rutig duk mot grå bakgrund" width="384" height="512" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-02.jpg" alt="Tre klädkombinationer på skyltdockor, en med dödskallehuvud" width="384" height="576" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-03.jpg" alt="Utställningsrum med teckningar på genomskinligt tyg" width="384" height="576" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-04.jpg" alt="Pappersförpackning med etikett mot grå bakgrund" width="384" height="576" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-05.jpg" alt="Grön och vit rutig duk med texten Skynda långsamt, kniv och gaffel" width="384" height="256" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-06.jpg" alt="Vas med blommor på en rutig duk mot svart bakgrund" width="384" height="576" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-07.jpg" alt="Trästol med randig, mönstrad sits" width="384" height="576" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-08.jpg" alt="Skivomslag i orange och gult bredvid en vinylskiva" width="384" height="256" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-09.jpg" alt="Hand som rör vid vitt tyg bredvid ett rött lock" width="384" height="576" loading="lazy" decoding="async"></li>
-        </ul>
-        <ul class="gallery__column" role="list">
-          <li class="gallery__item"><img src="images/gallery-10.jpg" alt="Affisch med texten Svinnbra recept" width="384" height="576" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-11.jpg" alt="Ryttare på vit häst mellan två gula parenteser" width="384" height="256" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-12.jpg" alt="Mörk utställningshall med projicerade växter" width="384" height="512" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-13.jpg" alt="Illustrerad stadssiluett med lyftkranar mot mintgrön bakgrund" width="384" height="256" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-14.jpg" alt="Hängande etikett i svart och rosa med texten Tusenmodar" width="384" height="256" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-15.jpg" alt="Svart omslag med ett runt hål och texten Strumpbyxor" width="384" height="576" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-16.jpg" alt="Linjeteckning av en öppen arkivlåda med etiketter" width="384" height="256" loading="lazy" decoding="async"></li>
-          <li class="gallery__item"><img src="images/gallery-17.jpg" alt="Illustration av ett rosa, randigt djur" width="384" height="576" loading="lazy" decoding="async"></li>
-        </ul>
-      </div>
+    <section class="gallery" id="case" aria-labelledby="gallery-title">
+      <h2 class="visually-hidden" id="gallery-title">Case</h2>
+        <div class="gallery__set gallery__set--all">
+          <h3 class="visually-hidden">All projects</h3>
+          <div class="gallery__grid">
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/vas-pa-duk.jpg" alt="Vas med blommor på en växtfärgad, rutig duk" width="672" height="896" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/klader-skelett.jpg" alt="Tre klädkombinationer på skyltdockor, en med dödskallehuvud" width="672" height="1460" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/utstallning.jpg" alt="Utställningsrum med teckningar på genomskinligt tyg" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/fropase-ivl.jpg" alt="Fröpåse för IVL Svenska Miljöinstitutet med texten Små frön, stor skillnad" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/skynda-langsamt-pasta.jpg" alt="Bokstäver av pasta som bildar orden Skynda långsamt på en grön och vit rutig duk" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/stol.jpg" alt="Trästol med randig, mönstrad sits" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/dukning-meny.jpg" alt="Dukad tallrik med en meny och växtfärgade tygbitar" width="672" height="448" loading="lazy" decoding="async"></li>
+            </ul>
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/svinnbra-recept.jpg" alt="Svinnbra Recept, mörk bild med titeln och en gul ruta" width="672" height="840" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/hast-ryttare.jpg" alt="Ryttare på vit häst mellan två gula parenteser" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/visual-arena.jpg" alt="Mörk utställningshall med projicerade växter" width="672" height="896" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/goteborg-stad.jpg" alt="Illustrerad stadssiluett med lyftkranar mot mintgrön bakgrund" width="672" height="378" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/tusenmoder.jpg" alt="Hängande etikett i svart och rosa med texten Tusenmoder" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/strumpbyxor.jpg" alt="Svart omslag med ett runt hål och texten Strumpbyxor" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/arkivlada.jpg" alt="Linjeteckning av en arkivlåda med stadsdelar på Hisingen" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/tadpoles.jpg" alt="Skivomslag till Tadpoles bredvid en vinylskiva" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/rosa-djur.jpg" alt="Illustration av ett rosa, randigt djur" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/hand-tyg.jpg" alt="Hand som rör vid vitt tyg bredvid ett rött lock" width="672" height="1008" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </div>
+        <div class="gallery__set gallery__set--digital">
+          <h3 class="visually-hidden">Digital design</h3>
+          <div class="gallery__grid">
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/klader-skelett.jpg" alt="Tre klädkombinationer på skyltdockor, en med dödskallehuvud" width="672" height="1460" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/arkivlada.jpg" alt="Linjeteckning av en arkivlåda med stadsdelar på Hisingen" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/goteborg-stad.jpg" alt="Illustrerad stadssiluett med lyftkranar mot mintgrön bakgrund" width="672" height="378" loading="lazy" decoding="async"></li>
+            </ul>
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/svinnbra-recept.jpg" alt="Svinnbra Recept, mörk bild med titeln och en gul ruta" width="672" height="840" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/hast-ryttare.jpg" alt="Ryttare på vit häst mellan två gula parenteser" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/visual-arena.jpg" alt="Mörk utställningshall med projicerade växter" width="672" height="896" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </div>
+        <div class="gallery__set gallery__set--textile">
+          <h3 class="visually-hidden">Textile</h3>
+          <div class="gallery__grid">
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/vas-pa-duk.jpg" alt="Vas med blommor på en växtfärgad, rutig duk" width="672" height="896" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/utstallning.jpg" alt="Utställningsrum med teckningar på genomskinligt tyg" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/stol.jpg" alt="Trästol med randig, mönstrad sits" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/dukning-meny.jpg" alt="Dukad tallrik med en meny och växtfärgade tygbitar" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/vaxtfargning-workshop.jpg" alt="Hand som färgar tyg med rödbetsfärg" width="672" height="1008" loading="lazy" decoding="async"></li>
+            </ul>
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/vaxtfargad-duk.jpg" alt="Växtfärgad rosa duk med svarta bönor" width="672" height="896" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/vaxtfargade-tyger.jpg" alt="Växtfärgade tygbitar och bönor" width="672" height="378" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/rosa-djur.jpg" alt="Illustration av ett rosa, randigt djur" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/hand-tyg.jpg" alt="Hand som rör vid vitt tyg bredvid ett rött lock" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/spillmaterial-affisch.jpg" alt="Affisch för workshopen Spillmaterial på HDK-Café" width="672" height="1008" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </div>
+        <div class="gallery__set gallery__set--publications">
+          <h3 class="visually-hidden">Publications</h3>
+          <div class="gallery__grid">
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/fropase-ivl.jpg" alt="Fröpåse för IVL Svenska Miljöinstitutet med texten Små frön, stor skillnad" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/skynda-langsamt-pasta-2.jpg" alt="Bokstäver av pasta som bildar orden Skynda långsamt på en grön och vit rutig duk" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/spillmaterial-bok.jpg" alt="Bok med titeln Spillmaterial" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/balans-uppslag.jpg" alt="Uppslag ur en publikation med rubriken Balans" width="672" height="448" loading="lazy" decoding="async"></li>
+            </ul>
+            <ul class="gallery__column" role="list">
+              <li class="gallery__item"><img src="images/gallery/tusenmoder.jpg" alt="Hängande etikett i svart och rosa med texten Tusenmoder" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/strumpbyxor.jpg" alt="Svart omslag med ett runt hål och texten Strumpbyxor" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/skynda-langsamt-hafte.jpg" alt="Häfte med omslaget Skynda långsamt" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/tadpoles.jpg" alt="Skivomslag till Tadpoles bredvid en vinylskiva" width="672" height="448" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </div>
     </section>
 
-    <section class="cv section" id="cv" aria-labelledby="cv-title">
+    <section class="cv section" id="cv" aria-labelledby="cv-title" lang="en">
       <div class="section__inner cv__grid">
         <h2 class="cv__title text-link-lg" id="cv-title">CV</h2>
-        <p class="cv__text text-body">Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra et etiam magna quam lacus integer mauris. Magnis quis.Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra.</p>
         <div class="cv__portrait media">
-          <img src="images/cv-portrait.jpg" alt="Ingrid sitter på en matta bland textilier, stolar och en radio" width="352" height="440" loading="lazy" decoding="async">
+          <img src="images/cv-portrait.jpg" alt="Ingrid sitter på en matta bland växtfärgade textilier, stolar och en radio" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="cv__text text-body">
+          <p>I'm Ingrid Öberg, a digital designer based in Gothenburg, with a background in multi&shy;disciplinary design. I move between the hands-on and the digital, from illustration and printed matter to interfaces and interactive work.</p>
+          <p>I studied at HDK-Valand, where I focused on publication design, illustration and natural plant dyeing. Working with paper, ink and plant-based colour taught me to care about material, process and the small details that make something feel considered. I'm now training as a Digital Designer at Yrgo, and I bring that same curiosity to digital products.</p>
+        </div>
+        <div class="cv__group cv__group--education">
+          <h3 class="cv__group-title text-subheading">Education</h3>
+          <ul class="cv__group-list text-body" role="list">
+            <li>Yrgo, Digital designer (2026–2028)</li>
+            <li>HDK-Valand, Design (2022–2025)</li>
+            <li>ÖG, Visuell Kommunikation (2021–2022)</li>
+            <li>AUB, Fine Art (2019–2020)</li>
+          </ul>
         </div>
         <div class="cv__group cv__group--tools">
           <h3 class="cv__group-title text-subheading">Tools</h3>
           <ul class="cv__group-list text-body" role="list">
             <li>Figma</li>
-            <li>Adobe</li>
-            <li>Cavalry</li>
+            <li>Adobe Creative Suite</li>
+            <li>Glyphs</li>
           </ul>
         </div>
-        <div class="cv__group cv__group--clients">
-          <h3 class="cv__group-title text-subheading">Clients</h3>
+        <div class="cv__group cv__group--experience">
+          <h3 class="cv__group-title text-subheading">Experience</h3>
           <ul class="cv__group-list text-body" role="list">
-            <li>Figma</li>
-            <li>Adobe</li>
-            <li>Cavalry</li>
+            <li>Praktik, F&amp;B Happy (2024)</li>
+            <li>Uppdrag för IVL (2025)</li>
+            <li>Design Assistant, Sveriges Kortfilmfestival (2026)</li>
           </ul>
         </div>
         <div class="cv__group cv__group--hobbies">
           <h3 class="cv__group-title text-subheading">Hobbies</h3>
           <ul class="cv__group-list text-body" role="list">
-            <li>Figma</li>
-            <li>Adobe</li>
-            <li>Cavalry</li>
-          </ul>
-        </div>
-        <div class="cv__group cv__group--education">
-          <h3 class="cv__group-title text-subheading">Education</h3>
-          <ul class="cv__group-list text-body" role="list">
-            <li>Figma</li>
-            <li>Adobe</li>
-            <li>Cavalry</li>
+            <li>Illustration</li>
+            <li>Natural dyeing</li>
+            <li>Food</li>
           </ul>
         </div>
         <div class="cv__wide media">
-          <img src="images/cv-wide.jpg" alt="Person i bruna byxor lutar sig mot en stol framför hängande textilier" width="736" height="491" loading="lazy" decoding="async">
+          <img src="images/cv-wide.jpg" alt="Person i bruna byxor lutar sig mot en stol framför hängande, växtfärgade textilier" width="736" height="491" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact" aria-labelledby="contact-title">
+    <section class="contact section" id="contact" aria-labelledby="contact-title" lang="en">
       <div class="section__inner contact__grid">
         <h2 class="contact__title text-link-lg" id="contact-title">Contact</h2>
-        <p class="contact__text text-body">Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra et etiam magna quam lacus integer mauris. Magnis quis.Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra.</p>
+        <p class="contact__item contact__item--email text-body">
+          <span class="contact__label">Email:</span>
+          <a class="contact__link" href="mailto:ingrid.oberg1@gmail.com">ingrid.oberg1@gmail.com</a>
+        </p>
+        <p class="contact__item contact__item--instagram text-body">
+          <span class="contact__label contact__label--instagram">Instagram:</span>
+          <a class="contact__link" href="https://www.instagram.com/ingrid_oberg/">@ingrid_oberg</a>
+        </p>
         <div class="contact__illustration media">
           <img src="images/contact-illustration.png" alt="Teckning av en snigel som bär ett kuvert" width="736" height="491" loading="lazy" decoding="async">
         </div>

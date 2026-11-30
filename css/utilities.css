@@ -26,3 +26,11 @@
 .skip-link:focus {
   transform: translateY(0);
 }
+
+/* Tangentbordsfokus för dolda kontroller (Case-knappen och filtren) */
+.case-toggle:focus-visible + label,
+.case-filter__input:focus-visible + label,
+a:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 3px;
+}

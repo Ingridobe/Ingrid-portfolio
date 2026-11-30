@@ -90,3 +90,10 @@ Varje steg avslutas med en commit och en avstämning med dig.
 7. **Bilder som inte fyller sin ram i Figma:** gallery-02 (kläderna), gallery-08 (vinylen) och gallery-10 (Svinnbra recept) har vita kanter inom sin ram. Är det avsiktligt?
 8. **Contact-texten på desktop:** textrutan i Figma är 78 px hög men texten är 130 px. På webben tar texten sin riktiga höjd, så illustrationen hamnar 52 px längre ner än i Figma. Sätt textrutan till "Hug" i Figma så stämmer de överens.
 9. **Vänsterkolumnens höjd:** i Figma är den 972 px. På webben följer den fönsterhöjden (100svh) så att den lodräta linjen alltid når ner till fönsterkanten.
+
+## Uppdatering: ny design med Case-filter
+
+- Menyn är nu CV, Contact och Case. Case öppnar en filterrad (All projects, Digital design, Textile, Publications) som byter galleri. Byggt utan JavaScript med checkbox, radioknappar och `:has()`.
+- Fyra gallerier enligt Figma-komponenten image_gallery (Desktop, Digital Design, Textile, Publications). 25 unika bilder i `images/gallery/`, 672 px breda.
+- Projektlistan har 15 riktiga projekt. Ny CV-text, Education, Tools, Experience och Hobbies, och Contact med e-post och Instagram.
+- Mobilens CV i Figma har fortfarande gamla platshållare. Innehållet följer desktop: Education och Experience i full bredd, Tools och Hobbies bredvid varandra.
