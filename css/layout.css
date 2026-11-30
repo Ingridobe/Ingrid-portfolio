@@ -314,6 +314,7 @@ body:has(#filter-publications:checked) .gallery__set--publications {
     height: 100vh;
     height: 100svh;
     margin-left: var(--grid-margin);
+    overflow-x: hidden; /* hover-bilder i listan ska inte ge horisontell scroll */
     overflow-y: auto;
     grid-template-columns: auto minmax(0, 1fr);
     grid-template-rows: auto auto auto 1fr;
@@ -374,6 +375,29 @@ body:has(#filter-publications:checked) .gallery__set--publications {
 
   .project-list__item:last-child {
     border-bottom: var(--border);
+  }
+
+  /* Hover: projektbild som overlay, positionerad som i Figma-prototypen.
+     x anges i procent av radens bredd så att bilden hamnar rätt även när kolumnen är smalare. */
+  .project-list__item {
+    position: relative;
+  }
+
+  .project-list__preview {
+    position: absolute;
+    left: var(--preview-x);
+    top: calc(var(--preview-y) - var(--border-width)); /* Figma mäter från radens ytterkant */
+    z-index: 2;
+    max-width: none;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s;
+  }
+
+  .project-list__item:hover .project-list__preview {
+    opacity: 1;
+    visibility: visible;
   }
 
   .project-list__year {
@@ -452,4 +476,25 @@ body:has(#filter-publications:checked) .gallery__set--publications {
     max-width: var(--design-size);
     margin-inline: auto;
   }
+}
+
+/* ---------- Video i galleriet (styrs av js/hover.js) ---------- */
+
+.gallery__item {
+  position: relative;
+}
+
+.gallery__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.gallery__item.is-playing .gallery__video {
+  opacity: 1;
 }
