@@ -32,6 +32,26 @@
     });
   });
 
+  // När ett projekt öppnas: lägg det på exakt samma plats som galleriet låg,
+  // så att titeln hamnar i höjd med menyn. Webbläsarna scrollar olika långt
+  // till #project-… på egen hand (Safari m.fl.), så vi sätter positionen själva.
+  function placeProject() {
+    if (location.hash.indexOf('#project-') !== 0) return;
+    var project = document.getElementById(location.hash.slice(1));
+    if (!project) return;
+    var header = document.querySelector('.site-header');
+    var desktop = window.matchMedia('(min-width: 64em)').matches;
+    var headerOffset = !desktop && header && getComputedStyle(header).position === 'sticky' ? header.offsetHeight : 0;
+    var margin = parseFloat(getComputedStyle(project).scrollMarginTop) || 0;
+    var top = project.getBoundingClientRect().top + window.pageYOffset - headerOffset - margin;
+    var root = document.documentElement;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, Math.max(0, top));
+    root.style.scrollBehavior = '';
+  }
+  window.addEventListener('hashchange', placeProject);
+  window.addEventListener('load', placeProject);
+
   // Byter man filter när ett projekt är öppet går man tillbaka till galleriet
   document.querySelectorAll('.case-filter__input').forEach(function (input) {
     input.addEventListener('change', function () {
