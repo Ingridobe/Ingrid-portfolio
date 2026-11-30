@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sv">
+<html lang="sv" id="top">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,8 +14,188 @@
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/utilities.css">
 </head>
 <body>
-  <!-- Innehållet byggs i steg 3 -->
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-header__logo" href="#top" aria-label="Till toppen">
+      <span class="logo" aria-hidden="true"></span>
+    </a>
+
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul class="site-nav__list text-link" role="list">
+        <li><a class="site-nav__link" href="#about">About</a></li>
+        <li><a class="site-nav__link" href="#contact">Contact</a></li>
+        <li><a class="site-nav__link" href="#cv">CV</a></li>
+      </ul>
+    </nav>
+
+    <div class="intro" id="about">
+      <h1 class="visually-hidden">Ingrid Öberg – portfolio</h1>
+      <p class="intro__text text-body">Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra et etiam magna quam lacus integer mauris.</p>
+    </div>
+
+    <section class="projects" aria-labelledby="projects-title">
+      <h2 class="visually-hidden" id="projects-title">Projekt</h2>
+      <ul class="project-list text-list" role="list">
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+          <li class="project-list__item">
+            <span class="project-list__year">2025</span>
+            <span class="project-list__title">27 Antennae</span>
+            <span class="project-list__category">Installation, Public Art</span>
+          </li>
+      </ul>
+    </section>
+  </header>
+
+  <main class="site-main" id="main">
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 class="visually-hidden" id="gallery-title">Galleri</h2>
+      <div class="gallery__grid">
+        <ul class="gallery__column" role="list">
+          <li class="gallery__item"><img src="images/gallery-01.jpg" alt="Vas med rosa blommor på en rutig duk mot grå bakgrund" width="384" height="512" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-02.jpg" alt="Tre klädkombinationer på skyltdockor, en med dödskallehuvud" width="384" height="576" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-03.jpg" alt="Utställningsrum med teckningar på genomskinligt tyg" width="384" height="576" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-04.jpg" alt="Pappersförpackning med etikett mot grå bakgrund" width="384" height="576" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-05.jpg" alt="Grön och vit rutig duk med texten Skynda långsamt, kniv och gaffel" width="384" height="256" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-06.jpg" alt="Vas med blommor på en rutig duk mot svart bakgrund" width="384" height="576" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-07.jpg" alt="Trästol med randig, mönstrad sits" width="384" height="576" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-08.jpg" alt="Skivomslag i orange och gult bredvid en vinylskiva" width="384" height="256" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-09.jpg" alt="Hand som rör vid vitt tyg bredvid ett rött lock" width="384" height="576" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul class="gallery__column" role="list">
+          <li class="gallery__item"><img src="images/gallery-10.jpg" alt="Affisch med texten Svinnbra recept" width="384" height="576" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-11.jpg" alt="Ryttare på vit häst mellan två gula parenteser" width="384" height="256" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-12.jpg" alt="Mörk utställningshall med projicerade växter" width="384" height="512" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-13.jpg" alt="Illustrerad stadssiluett med lyftkranar mot mintgrön bakgrund" width="384" height="256" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-14.jpg" alt="Hängande etikett i svart och rosa med texten Tusenmodar" width="384" height="256" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-15.jpg" alt="Svart omslag med ett runt hål och texten Strumpbyxor" width="384" height="576" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-16.jpg" alt="Linjeteckning av en öppen arkivlåda med etiketter" width="384" height="256" loading="lazy" decoding="async"></li>
+          <li class="gallery__item"><img src="images/gallery-17.jpg" alt="Illustration av ett rosa, randigt djur" width="384" height="576" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv section" id="cv" aria-labelledby="cv-title">
+      <div class="section__inner cv__grid">
+        <h2 class="cv__title text-link-lg" id="cv-title">CV</h2>
+        <p class="cv__text text-body">Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra et etiam magna quam lacus integer mauris. Magnis quis.Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra.</p>
+        <div class="cv__portrait">
+          <img src="images/cv-portrait.jpg" alt="Ingrid sitter på en matta bland textilier, stolar och en radio" width="352" height="440" loading="lazy" decoding="async">
+        </div>
+        <div class="cv__group">
+          <h3 class="cv__group-title text-subheading">Tools</h3>
+          <ul class="cv__group-list text-body" role="list">
+            <li>Figma</li>
+            <li>Adobe</li>
+            <li>Cavalry</li>
+          </ul>
+        </div>
+        <div class="cv__group">
+          <h3 class="cv__group-title text-subheading">Clients</h3>
+          <ul class="cv__group-list text-body" role="list">
+            <li>Figma</li>
+            <li>Adobe</li>
+            <li>Cavalry</li>
+          </ul>
+        </div>
+        <div class="cv__group">
+          <h3 class="cv__group-title text-subheading">Hobbies</h3>
+          <ul class="cv__group-list text-body" role="list">
+            <li>Figma</li>
+            <li>Adobe</li>
+            <li>Cavalry</li>
+          </ul>
+        </div>
+        <div class="cv__group">
+          <h3 class="cv__group-title text-subheading">Education</h3>
+          <ul class="cv__group-list text-body" role="list">
+            <li>Figma</li>
+            <li>Adobe</li>
+            <li>Cavalry</li>
+          </ul>
+        </div>
+        <div class="cv__wide">
+          <img src="images/cv-wide.jpg" alt="Person i bruna byxor lutar sig mot en stol framför hängande textilier" width="736" height="491" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="section__inner contact__grid">
+        <h2 class="contact__title text-link-lg" id="contact-title">Contact</h2>
+        <p class="contact__text text-body">Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra et etiam magna quam lacus integer mauris. Magnis quis.Lorem ipsum dolor sit amet consectetur. Varius volutpat sed at interdum pulvinar ut nunc sed. Egestas viverra.</p>
+        <div class="contact__illustration">
+          <img src="images/contact-illustration.png" alt="Teckning av en snigel som bär ett kuvert" width="736" height="491" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

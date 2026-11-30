@@ -59,7 +59,7 @@ Varje steg avslutas med en commit och en avstämning med dig.
    - Lägga in typsnittsfilerna i `fonts/`.
    - Gjort: 17 galleribilder (`gallery-01`–`09` vänster kolumn, `10`–`17` höger), `cv-portrait`, `cv-wide` och `contact-illustration`.
      De är utskurna ur Figmas rendering i exakt slotstorlek, i 1x (384 px breda i galleriet). 2x-versioner läggs till när figma.com är nåbart eller när originalfilerna finns.
-3. **HTML-struktur**
+3. **HTML-struktur** – klart
    - Semantisk markup för alla sektioner: `header`, `nav`, projektlista som `ol`/`table`, galleri, CV och kontakt.
    - Ingen layout ännu, så att innehåll och ordning kan granskas först.
 4. **Mobillayout (375)**
