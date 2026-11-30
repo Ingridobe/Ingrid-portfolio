@@ -102,7 +102,7 @@ Varje steg avslutas med en commit och en avstämning med dig.
 
 - Steg 1–8 klara. Sajten är publicerad på https://ingridobe.github.io/Ingrid-portfolio/
 - Tillgänglighet: engelska alt-texter, lang="en", fokusramar, skip-länk, tangentbordsnavigering testad, reducerad rörelse respekteras (videor, mjuk scroll).
-- Kontrast: filterlänkarnas grå #989898 har 2,9:1 mot vitt (krav 4,5:1). Förslag: #767676 (4,5:1). Väntar på beslut.
+- Kontrast: filterlänkarnas grå är ändrad från #989898 (2,9:1) till #767676 (4,5:1) så att den klarar WCAG AA.
 - Sidtitel, beskrivning, delningsbild (Open Graph) och favicon tillagda.
-- Mobil jämförd med Figma: stämmer. Den tomma Tools_container i mobil-About i Figma är inte inbyggd.
+- Mobil jämförd med Figma: stämmer. Den tomma Tools_container i mobil-About är borttagen i Figma.
 - Kvar/idéer: typsnitt (IBM Plex Sans i stället för PP Neue Machina), riktig logga, projektvyer för fler projekt, engelska projekttexter.
