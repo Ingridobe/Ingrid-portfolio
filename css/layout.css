@@ -211,11 +211,22 @@ body:has(.project:target) .gallery__set {
   display: none !important;
 }
 
-.project__title {
+.project__header {
   grid-column: 1 / -1;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--grid-gap);
   padding-block: var(--nav-row-padding, 0.75rem);
   border-bottom: var(--border-width) solid var(--color-text);
   color: var(--color-text);
+}
+
+.project__back {
+  transition: color 0.15s ease;
+}
+
+.project__back:hover {
+  color: var(--color-text-secondary);
 }
 
 .project__text {
@@ -497,10 +508,6 @@ body:has(.project:target) .gallery__set {
   }
 
   /* ---------- CV ---------- */
-
-  .cv__title {
-    grid-column: 1 / span 2;
-  }
 
   .cv__portrait {
     grid-row: 1 / span 3;

@@ -24,6 +24,14 @@
     }
   }
 
+  // Pilen i en projektvy leder tillbaka till startsidan med alla projekt
+  document.querySelectorAll('.project__back').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var all = document.getElementById('filter-all');
+      if (all) all.checked = true;
+    });
+  });
+
   // Byter man filter när ett projekt är öppet går man tillbaka till galleriet
   document.querySelectorAll('.case-filter__input').forEach(function (input) {
     input.addEventListener('change', function () {
