@@ -11,8 +11,6 @@
 (function () {
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var canHover = window.matchMedia('(hover: hover)').matches;
-  if (reduceMotion) return;
-
   function bind(target, start, stop) {
     if (canHover) {
       target.addEventListener('mouseenter', start);
@@ -25,6 +23,15 @@
       });
     }
   }
+
+  // Byter man filter när ett projekt är öppet går man tillbaka till galleriet
+  document.querySelectorAll('.case-filter__input').forEach(function (input) {
+    input.addEventListener('change', function () {
+      if (location.hash.indexOf('#project-') === 0) location.hash = 'case';
+    });
+  });
+
+  if (reduceMotion) return;
 
   // Videor som spelar hela tiden (data-autoplay) – pausas när de inte syns
   var autoItems = document.querySelectorAll('[data-video][data-autoplay]');

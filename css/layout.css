@@ -175,6 +175,76 @@ body:has(#filter-printed-matter:checked) .gallery__set--printed-matter {
   height: auto;
 }
 
+/* ---------- Klickbara projekt ---------- */
+
+.gallery__link {
+  display: block;
+  cursor: pointer;
+}
+
+.project-list__link {
+  color: inherit;
+}
+
+/* Hela raden i listan är klickbar */
+.project-list__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* ---------- Projektvyer (Figma: image_gallery, varianterna SPÅR, Skynda Långsamt 2.0, Familjehem) ----------
+   Ett projekt visas när adressen slutar på #project-namn. Då döljs galleriet. */
+
+.project {
+  display: none;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+.project:target {
+  display: grid;
+}
+
+body:has(.project:target) .gallery__set {
+  display: none !important;
+}
+
+.project__title {
+  grid-column: 1 / -1;
+  padding-block: var(--nav-row-padding, 0.75rem);
+  border-bottom: var(--border-width) solid var(--color-text);
+  color: var(--color-text);
+}
+
+.project__text {
+  grid-column: 1 / -1;
+}
+
+.project__media {
+  position: relative;
+  overflow: hidden;
+  grid-column: 1 / -1;
+  aspect-ratio: 1200 / 799.9;
+}
+
+.project__media--half {
+  grid-column: span 2;
+}
+
+.project__media--tall {
+  aspect-ratio: 899.94 / 1200;
+}
+
+.project__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 /* ---------- Sektioner (CV, Contact) ---------- */
 
 .section {
@@ -286,7 +356,7 @@ body:has(#filter-printed-matter:checked) .gallery__set--printed-matter {
 }
 
 .contact__illustration {
-  grid-column: 1 / span 9;
+  grid-column: 8 / span 5;
   grid-row: 4;
   aspect-ratio: 6 / 4;
 }
@@ -467,7 +537,6 @@ body:has(#filter-printed-matter:checked) .gallery__set--printed-matter {
   }
 
   .contact__illustration {
-    grid-column: 1 / -1;
     grid-row: 3;
   }
 }

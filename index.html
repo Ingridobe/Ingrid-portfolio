@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sv" id="top">
+<html lang="en" id="top">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,23 +10,23 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400&display=swap">
 
-  <link rel="stylesheet" href="css/reset.css?v=20261130">
-  <link rel="stylesheet" href="css/tokens.css?v=20261130">
-  <link rel="stylesheet" href="css/typography.css?v=20261130">
-  <link rel="stylesheet" href="css/layout.css?v=20261130">
-  <link rel="stylesheet" href="css/utilities.css?v=20261130">
+  <link rel="stylesheet" href="css/reset.css?v=20261201">
+  <link rel="stylesheet" href="css/tokens.css?v=20261201">
+  <link rel="stylesheet" href="css/typography.css?v=20261201">
+  <link rel="stylesheet" href="css/layout.css?v=20261201">
+  <link rel="stylesheet" href="css/utilities.css?v=20261201">
 </head>
 <body>
-  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a class="site-header__logo" href="#top" aria-label="Till toppen">
+    <a class="site-header__logo" href="#top" aria-label="Back to top">
       <span class="logo" aria-hidden="true"></span>
     </a>
 
-    <nav class="site-nav" aria-label="Huvudmeny">
+    <nav class="site-nav" aria-label="Main menu">
       <ul class="site-nav__list text-link" role="list">
-        <li><a class="site-nav__link" href="#cv">CV</a></li>
+        <li><a class="site-nav__link" href="#about">About</a></li>
         <li><a class="site-nav__link" href="#contact">Contact</a></li>
         <li class="site-nav__case">
           <input class="case-toggle visually-hidden" type="checkbox" id="case-toggle" aria-controls="case-filter">
@@ -36,7 +36,7 @@
     </nav>
 
     <fieldset class="case-filter text-list" id="case-filter">
-      <legend class="visually-hidden">Visa projekt</legend>
+      <legend class="visually-hidden">Show projects</legend>
       <input class="case-filter__input visually-hidden" type="radio" name="case-filter" id="filter-all" value="all" checked>
       <label class="case-filter__label" for="filter-all">All projects</label>
       <input class="case-filter__input visually-hidden" type="radio" name="case-filter" id="filter-digital" value="digital">
@@ -47,66 +47,66 @@
       <label class="case-filter__label" for="filter-printed-matter">Printed matter</label>
     </fieldset>
 
-    <div class="intro" id="about" lang="en">
+    <div class="intro">
       <h1 class="visually-hidden">Ingrid Öberg – portfolio</h1>
       <p class="intro__text text-body">I'm Ingrid Öberg, a digital designer based in Gothenburg, with a background in multi&shy;disciplinary design.</p>
     </div>
 
     <section class="projects" aria-labelledby="projects-title">
-      <h2 class="visually-hidden" id="projects-title">Projekt</h2>
+      <h2 class="visually-hidden" id="projects-title">Projects</h2>
       <ul class="project-list text-list" role="list">
           <li class="project-list__item" style="--preview-x: 44.71%; --preview-y: 8px;">
             <span class="project-list__year">2026</span>
-            <span class="project-list__title">SPÅR</span>
+            <a class="project-list__title project-list__link" href="#project-spar">SPÅR</a>
             <span class="project-list__category">Landing Page</span>
             <img class="project-list__preview" src="images/list/spar.jpg" alt="" width="144" height="144" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 42.454%; --preview-y: 45px;">
             <span class="project-list__year">2026</span>
             <span class="project-list__title">Svinnbra Recept</span>
-            <span class="project-list__category">Appdesign</span>
+            <span class="project-list__category">App design</span>
             <img class="project-list__preview" src="images/list/svinnbra-recept.jpg" alt="" width="144" height="220" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 30.149%; --preview-y: 45px;">
             <span class="project-list__year">2026</span>
             <span class="project-list__title">Visual Arena</span>
-            <span class="project-list__category">Immersiv upplevelse</span>
+            <span class="project-list__category">Immersive experience</span>
             <img class="project-list__preview" src="images/list/visual-arena.png" alt="" width="208" height="129" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 50.042%; --preview-y: 45px;">
             <span class="project-list__year">2026</span>
-            <span class="project-list__title">Familjehem Göteborg Stad</span>
+            <a class="project-list__title project-list__link" href="#project-familjehem">Familjehem Göteborg Stad</a>
             <span class="project-list__category">Animation</span>
             <img class="project-list__preview" src="images/list/familjehem-goteborg.jpg" alt="" width="147" height="85" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 47.171%; --preview-y: 45px;">
             <span class="project-list__year">2026</span>
             <span class="project-list__title">Banditen</span>
-            <span class="project-list__category">Appdesign</span>
+            <span class="project-list__category">App design</span>
             <img class="project-list__preview" src="images/list/banditen.jpg" alt="" width="122" height="246" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 39.378%; --preview-y: 45px;">
             <span class="project-list__year">2025</span>
             <span class="project-list__title">Fröpåsar, IVL</span>
-            <span class="project-list__category">Förpackningsdesign</span>
+            <span class="project-list__category">Packaging design</span>
             <img class="project-list__preview project-list__preview--cover" src="images/list/fropasar-ivl.jpg" data-gif="images/media/fropasar-ivl.gif" alt="" width="164" height="164" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 34.045%; --preview-y: 45px;">
             <span class="project-list__year">2025</span>
             <span class="project-list__title">Skynda Långsamt 3.0</span>
-            <span class="project-list__category">Växtfärgning</span>
+            <span class="project-list__category">Natural dyeing</span>
             <img class="project-list__preview" src="images/list/skynda-langsamt-3.jpg" alt="" width="142" height="189" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 28.303%; --preview-y: 45px;">
             <span class="project-list__year">2025</span>
             <span class="project-list__title">Spillmaterial</span>
-            <span class="project-list__category">Examensarbete</span>
+            <span class="project-list__category">Bachelor project</span>
             <img class="project-list__preview" src="images/list/spillmaterial.jpg" alt="" width="172" height="107" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 40.403%; --preview-y: 45px;">
             <span class="project-list__year">2024</span>
-            <span class="project-list__title">Skynda Långsamt 2.0</span>
-            <span class="project-list__category">Växtfärgning</span>
+            <a class="project-list__title project-list__link" href="#project-skynda-langsamt-2">Skynda Långsamt 2.0</a>
+            <span class="project-list__category">Natural dyeing</span>
             <img class="project-list__preview" src="images/list/skynda-langsamt-2.jpg" alt="" width="140" height="186" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 46.146%; --preview-y: 8px;">
@@ -118,7 +118,7 @@
           <li class="project-list__item" style="--preview-x: 29.943%; --preview-y: 45px;">
             <span class="project-list__year">2024</span>
             <span class="project-list__title">Strumpbyxor</span>
-            <span class="project-list__category">Publikation</span>
+            <span class="project-list__category">Publication</span>
             <img class="project-list__preview" src="images/list/strumpbyxor.jpg" alt="" width="132" height="132" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 38.557%; --preview-y: 45px;">
@@ -130,19 +130,19 @@
           <li class="project-list__item" style="--preview-x: 55.99%; --preview-y: -210px;">
             <span class="project-list__year">2023</span>
             <span class="project-list__title">Om det händer mig, kan det hända dig</span>
-            <span class="project-list__category">Utforskande, textilarbete</span>
+            <span class="project-list__category">Textile exploration</span>
             <img class="project-list__preview" src="images/list/om-det-hander-mig.jpg" alt="" width="133" height="202" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 50.042%; --preview-y: -137px;">
             <span class="project-list__year">2023</span>
             <span class="project-list__title">Tusenmoder</span>
-            <span class="project-list__category">Typsnittsdesign</span>
+            <span class="project-list__category">Type design</span>
             <img class="project-list__preview" src="images/list/tusenmoder.jpg" alt="" width="89" height="132" decoding="async">
           </li>
           <li class="project-list__item" style="--preview-x: 50.042%; --preview-y: -153px;">
             <span class="project-list__year">2022</span>
             <span class="project-list__title">Tadpoles</span>
-            <span class="project-list__category">Albumcover</span>
+            <span class="project-list__category">Album cover</span>
             <img class="project-list__preview" src="images/list/tadpoles.jpg" alt="" width="95" height="144" decoding="async">
           </li>
       </ul>
@@ -156,25 +156,25 @@
           <h3 class="visually-hidden">All projects</h3>
           <div class="gallery__grid">
             <ul class="gallery__column" role="list">
-              <li class="gallery__item"><img src="images/gallery/vas-pa-duk.jpg" alt="Vas med blommor på en växtfärgad, rutig duk" width="672" height="896" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/klader-skelett.mp4" data-autoplay data-fit="contain"><img src="images/gallery/klader-skelett.jpg" alt="Tre klädkombinationer på skyltdockor, en med dödskallehuvud" width="672" height="1460" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/utstallning.jpg" alt="Utställningsrum med teckningar på genomskinligt tyg" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/fropase-ivl.jpg" alt="Fröpåse för IVL Svenska Miljöinstitutet med texten Små frön, stor skillnad" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/skynda-langsamt-pasta.jpg" alt="Bokstäver av pasta som bildar orden Skynda långsamt på en grön och vit rutig duk" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/stol.jpg" alt="Trästol med randig, mönstrad sits" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/dukning-meny.jpg" alt="Dukad tallrik med en meny och växtfärgade tygbitar" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><a class="gallery__link" href="#project-skynda-langsamt-2" aria-label="Skynda Långsamt 2.0"><img src="images/gallery/vas-pa-duk.jpg" alt="Vase of flowers on a plant-dyed checked tablecloth" width="672" height="896" decoding="async"></a></li>
+              <li class="gallery__item" data-video="images/media/klader-skelett.mp4" data-autoplay data-fit="contain"><img src="images/gallery/klader-skelett.jpg" alt="Three outfits on mannequins, one with a skull head" width="672" height="1460" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/utstallning.jpg" alt="Exhibition room with drawings on sheer fabric" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/fropase-ivl.jpg" alt="Seed packet for IVL Swedish Environmental Research Institute" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/skynda-langsamt-pasta.jpg" alt="Pasta letters spelling Skynda långsamt on a green and white checked tablecloth" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/stol.jpg" alt="Wooden chair with a striped, patterned seat" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/dukning-meny.jpg" alt="Place setting with a menu and plant-dyed fabric" width="672" height="448" loading="lazy" decoding="async"></li>
             </ul>
             <ul class="gallery__column" role="list">
-              <li class="gallery__item" data-video="images/media/svinnbra-recept.mp4" data-fit="contain" style="--video-bg: #9d9b9b;"><img src="images/gallery/svinnbra-recept.jpg" alt="Svinnbra Recept, mörk bild med titeln och en gul ruta" width="672" height="840" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/hast-ryttare.jpg" alt="Ryttare på vit häst mellan två gula parenteser" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/visual-arena.jpg" alt="Mörk utställningshall med projicerade växter" width="672" height="896" loading="lazy" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/goteborg-stad.mp4" data-fit="contain"><img src="images/gallery/goteborg-stad.jpg" alt="Illustrerad stadssiluett med lyftkranar mot mintgrön bakgrund" width="672" height="378" loading="lazy" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/tusenmoder.mp4"><img src="images/gallery/tusenmoder.jpg" alt="Hängande etikett i svart och rosa med texten Tusenmoder" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/strumpbyxor.jpg" alt="Svart omslag med ett runt hål och texten Strumpbyxor" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/arkivlada.jpg" alt="Linjeteckning av en arkivlåda med stadsdelar på Hisingen" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/tadpoles.jpg" alt="Skivomslag till Tadpoles bredvid en vinylskiva" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/rosa-djur.jpg" alt="Illustration av ett rosa, randigt djur" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/hand-tyg.mp4" data-autoplay style="--video-bg: #000;"><img src="images/gallery/hand-tyg.jpg" alt="Hand som rör vid vitt tyg bredvid ett rött lock" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/svinnbra-recept.mp4" data-fit="contain" style="--video-bg: #9d9b9b;"><img src="images/gallery/svinnbra-recept.jpg" alt="Svinnbra Recept app, title screen" width="672" height="840" decoding="async"></li>
+              <li class="gallery__item"><a class="gallery__link" href="#project-spar" aria-label="SPÅR"><img src="images/gallery/hast-ryttare.jpg" alt="Rider on a white horse between two yellow brackets" width="672" height="448" loading="lazy" decoding="async"></a></li>
+              <li class="gallery__item"><img src="images/gallery/visual-arena.jpg" alt="Dark exhibition hall with projected plants" width="672" height="896" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/goteborg-stad.mp4" data-fit="contain"><a class="gallery__link" href="#project-familjehem" aria-label="Familjehem Göteborg Stad"><img src="images/gallery/goteborg-stad.jpg" alt="Illustrated city skyline with cranes on a mint green background" width="672" height="378" loading="lazy" decoding="async"></a></li>
+              <li class="gallery__item" data-video="images/media/tusenmoder.mp4"><img src="images/gallery/tusenmoder.jpg" alt="Black and pink tag set in the typeface Tusenmoder" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/strumpbyxor.jpg" alt="Black cover with a round hole and the title Strumpbyxor" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/arkivlada.jpg" alt="Line drawing of a filing drawer with neighbourhoods of Hisingen" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/tadpoles.jpg" alt="Tadpoles album cover next to a vinyl record" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/rosa-djur.jpg" alt="Illustration of a pink, striped animal" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/hand-tyg.mp4" data-autoplay style="--video-bg: #000;"><img src="images/gallery/hand-tyg.jpg" alt="Hand touching white fabric next to a red lid" width="672" height="1008" loading="lazy" decoding="async"></li>
             </ul>
           </div>
         </div>
@@ -182,14 +182,14 @@
           <h3 class="visually-hidden">Digital design</h3>
           <div class="gallery__grid">
             <ul class="gallery__column" role="list">
-              <li class="gallery__item" data-video="images/media/klader-skelett.mp4" data-autoplay data-fit="contain"><img src="images/gallery/klader-skelett.jpg" alt="Tre klädkombinationer på skyltdockor, en med dödskallehuvud" width="672" height="1460" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/arkivlada.jpg" alt="Linjeteckning av en arkivlåda med stadsdelar på Hisingen" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/goteborg-stad.mp4" data-fit="contain"><img src="images/gallery/goteborg-stad.jpg" alt="Illustrerad stadssiluett med lyftkranar mot mintgrön bakgrund" width="672" height="378" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/klader-skelett.mp4" data-autoplay data-fit="contain"><img src="images/gallery/klader-skelett.jpg" alt="Three outfits on mannequins, one with a skull head" width="672" height="1460" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/arkivlada.jpg" alt="Line drawing of a filing drawer with neighbourhoods of Hisingen" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/goteborg-stad.mp4" data-fit="contain"><a class="gallery__link" href="#project-familjehem" aria-label="Familjehem Göteborg Stad"><img src="images/gallery/goteborg-stad.jpg" alt="Illustrated city skyline with cranes on a mint green background" width="672" height="378" loading="lazy" decoding="async"></a></li>
             </ul>
             <ul class="gallery__column" role="list">
-              <li class="gallery__item" data-video="images/media/svinnbra-recept.mp4" data-fit="contain" style="--video-bg: #9d9b9b;"><img src="images/gallery/svinnbra-recept.jpg" alt="Svinnbra Recept, mörk bild med titeln och en gul ruta" width="672" height="840" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/hast-ryttare.jpg" alt="Ryttare på vit häst mellan två gula parenteser" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/visual-arena.jpg" alt="Mörk utställningshall med projicerade växter" width="672" height="896" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/svinnbra-recept.mp4" data-fit="contain" style="--video-bg: #9d9b9b;"><img src="images/gallery/svinnbra-recept.jpg" alt="Svinnbra Recept app, title screen" width="672" height="840" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><a class="gallery__link" href="#project-spar" aria-label="SPÅR"><img src="images/gallery/hast-ryttare.jpg" alt="Rider on a white horse between two yellow brackets" width="672" height="448" loading="lazy" decoding="async"></a></li>
+              <li class="gallery__item"><img src="images/gallery/visual-arena.jpg" alt="Dark exhibition hall with projected plants" width="672" height="896" loading="lazy" decoding="async"></li>
             </ul>
           </div>
         </div>
@@ -197,18 +197,18 @@
           <h3 class="visually-hidden">Textile</h3>
           <div class="gallery__grid">
             <ul class="gallery__column" role="list">
-              <li class="gallery__item"><img src="images/gallery/vas-pa-duk.jpg" alt="Vas med blommor på en växtfärgad, rutig duk" width="672" height="896" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/utstallning.jpg" alt="Utställningsrum med teckningar på genomskinligt tyg" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/stol.jpg" alt="Trästol med randig, mönstrad sits" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/dukning-meny.jpg" alt="Dukad tallrik med en meny och växtfärgade tygbitar" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/vaxtfargning-workshop.jpg" alt="Hand som färgar tyg med rödbetsfärg" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><a class="gallery__link" href="#project-skynda-langsamt-2" aria-label="Skynda Långsamt 2.0"><img src="images/gallery/vas-pa-duk.jpg" alt="Vase of flowers on a plant-dyed checked tablecloth" width="672" height="896" loading="lazy" decoding="async"></a></li>
+              <li class="gallery__item"><img src="images/gallery/utstallning.jpg" alt="Exhibition room with drawings on sheer fabric" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/stol.jpg" alt="Wooden chair with a striped, patterned seat" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/dukning-meny.jpg" alt="Place setting with a menu and plant-dyed fabric" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/vaxtfargning-workshop.jpg" alt="Hand dyeing fabric with beetroot" width="672" height="1008" loading="lazy" decoding="async"></li>
             </ul>
             <ul class="gallery__column" role="list">
-              <li class="gallery__item"><img src="images/gallery/vaxtfargad-duk.jpg" alt="Växtfärgad rosa duk med svarta bönor" width="672" height="896" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/vaxtfargade-tyger.jpg" alt="Växtfärgade tygbitar och bönor" width="672" height="378" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/rosa-djur.jpg" alt="Illustration av ett rosa, randigt djur" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/hand-tyg.mp4" data-autoplay style="--video-bg: #000;"><img src="images/gallery/hand-tyg.jpg" alt="Hand som rör vid vitt tyg bredvid ett rött lock" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/spillmaterial-affisch.jpg" alt="Affisch för workshopen Spillmaterial på HDK-Café" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/vaxtfargad-duk.jpg" alt="Pink plant-dyed cloth with black beans" width="672" height="896" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/vaxtfargade-tyger.jpg" alt="Plant-dyed fabric pieces with beans" width="672" height="378" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/rosa-djur.jpg" alt="Illustration of a pink, striped animal" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/hand-tyg.mp4" data-autoplay style="--video-bg: #000;"><img src="images/gallery/hand-tyg.jpg" alt="Hand touching white fabric next to a red lid" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/spillmaterial-affisch.jpg" alt="Poster for the Spillmaterial workshop at HDK-Café" width="672" height="1008" loading="lazy" decoding="async"></li>
             </ul>
           </div>
         </div>
@@ -216,30 +216,53 @@
           <h3 class="visually-hidden">Printed matter</h3>
           <div class="gallery__grid">
             <ul class="gallery__column" role="list">
-              <li class="gallery__item"><img src="images/gallery/fropase-ivl.jpg" alt="Fröpåse för IVL Svenska Miljöinstitutet med texten Små frön, stor skillnad" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/skynda-langsamt-pasta-2.jpg" alt="Bokstäver av pasta som bildar orden Skynda långsamt på en grön och vit rutig duk" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/spillmaterial-bok.jpg" alt="Bok med titeln Spillmaterial" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/balans-uppslag.mp4"><img src="images/gallery/balans-uppslag.jpg" alt="Uppslag ur en publikation med rubriken Balans" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/fropase-ivl.jpg" alt="Seed packet for IVL Swedish Environmental Research Institute" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/skynda-langsamt-pasta-2.jpg" alt="Pasta letters spelling Skynda långsamt on a green and white checked tablecloth" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/spillmaterial-bok.jpg" alt="Book titled Spillmaterial" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/balans-uppslag.mp4"><img src="images/gallery/balans-uppslag.jpg" alt="Spread from a publication with the heading Balans" width="672" height="448" loading="lazy" decoding="async"></li>
             </ul>
             <ul class="gallery__column" role="list">
-              <li class="gallery__item" data-video="images/media/tusenmoder.mp4"><img src="images/gallery/tusenmoder.jpg" alt="Hängande etikett i svart och rosa med texten Tusenmoder" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/strumpbyxor.jpg" alt="Svart omslag med ett runt hål och texten Strumpbyxor" width="672" height="1008" loading="lazy" decoding="async"></li>
-              <li class="gallery__item" data-video="images/media/skynda-langsamt-hafte.mp4"><img src="images/gallery/skynda-langsamt-hafte.jpg" alt="Häfte med omslaget Skynda långsamt" width="672" height="448" loading="lazy" decoding="async"></li>
-              <li class="gallery__item"><img src="images/gallery/tadpoles.jpg" alt="Skivomslag till Tadpoles bredvid en vinylskiva" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/tusenmoder.mp4"><img src="images/gallery/tusenmoder.jpg" alt="Black and pink tag set in the typeface Tusenmoder" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/strumpbyxor.jpg" alt="Black cover with a round hole and the title Strumpbyxor" width="672" height="1008" loading="lazy" decoding="async"></li>
+              <li class="gallery__item" data-video="images/media/skynda-langsamt-hafte.mp4"><img src="images/gallery/skynda-langsamt-hafte.jpg" alt="Spread from the booklet Skynda långsamt with the heading Slow food" width="672" height="448" loading="lazy" decoding="async"></li>
+              <li class="gallery__item"><img src="images/gallery/tadpoles.jpg" alt="Tadpoles album cover next to a vinyl record" width="672" height="448" loading="lazy" decoding="async"></li>
             </ul>
           </div>
         </div>
+    
+        <!-- Projektvyer: visas när man klickar på ett projekt (#project-...) -->
+        <article class="project" id="project-spar" aria-labelledby="project-spar-title">
+          <h3 class="project__title text-link" id="project-spar-title">SPÅR</h3>
+          <div class="project__media project__media--wide"><img src="images/projects/spar-1.jpg" alt="Spår glasses case, packaging and sunglasses on a teal background" width="1095" height="730" loading="lazy" decoding="async"></div>
+          <p class="project__text text-body">Lorem ipsum dolor sit amet consectetur. Semper tellus scelerisque sed euismod consectetur scelerisque tincidunt. Aliquam aenean fermentum eget aliquet pulvinar nam lobortis senectus massa. Urna odio pellentesque porta donec iaculis mi fringilla. Neque congue vestibulum in enim. Elit id sit mauris erat sed in natoque. Amet vel nunc sed porttitor.</p>
+          <div class="project__media project__media--half"><img src="images/projects/spar-2.jpg" alt="Spår glasses case and sunglasses" width="531" height="354" loading="lazy" decoding="async"></div>
+          <div class="project__media project__media--half"><img src="images/projects/spar-3.jpg" alt="Spår glasses case and sunglasses" width="531" height="354" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="project" id="project-skynda-langsamt-2" aria-labelledby="project-skynda-langsamt-2-title">
+          <h3 class="project__title text-link" id="project-skynda-langsamt-2-title">Skynda Långsamt 2.0</h3>
+          <div class="project__media project__media--wide"><img src="images/projects/skynda-langsamt-2-1.jpg" alt="Plant-dyed checked tablecloth with a vase of flowers and plates" width="1095" height="730" loading="lazy" decoding="async"></div>
+          <p class="project__text text-body">Lorem ipsum dolor sit amet consectetur. Semper tellus scelerisque sed euismod consectetur scelerisque tincidunt. Aliquam aenean fermentum eget aliquet pulvinar nam lobortis senectus massa. Urna odio pellentesque porta donec iaculis mi fringilla. Neque congue vestibulum in enim. Elit id sit mauris erat sed in natoque. Amet vel nunc sed porttitor.</p>
+          <div class="project__media project__media--half"><img src="images/projects/skynda-langsamt-2-2.jpg" alt="Hands arranging food on the plant-dyed tablecloth" width="531" height="354" loading="lazy" decoding="async"></div>
+          <div class="project__media project__media--half"><img src="images/projects/skynda-langsamt-2-3.jpg" alt="Plant-dyed fabric squares with beans and bread" width="531" height="354" loading="lazy" decoding="async"></div>
+          <p class="project__text text-body">Lorem ipsum dolor sit amet consectetur. Semper tellus scelerisque sed euismod consectetur scelerisque tincidunt. Aliquam aenean fermentum eget aliquet pulvinar nam lobortis senectus massa. Urna odio pellentesque porta donec iaculis mi fringilla. Neque congue vestibulum in enim. Elit id sit mauris erat sed in natoque. Amet vel nunc sed porttitor.</p>
+          <div class="project__media project__media--tall"><img src="images/projects/skynda-langsamt-2-4.jpg" alt="Person setting the plant-dyed table in the dark" width="1095" height="1460" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="project" id="project-familjehem" aria-labelledby="project-familjehem-title">
+          <h3 class="project__title text-link" id="project-familjehem-title">Familjehem Göteborg stad Animation</h3>
+          <div class="project__media project__media--wide gallery__item" data-video="images/media/goteborg-stad.mp4" data-autoplay><img src="images/projects/familjehem-1.jpg" alt="Animated illustration of a city skyline with cranes on a mint green background" width="1095" height="730" loading="lazy" decoding="async"></div>
+          <p class="project__text text-body">Lorem ipsum dolor sit amet consectetur. Semper tellus scelerisque sed euismod consectetur scelerisque tincidunt. Aliquam aenean fermentum eget aliquet pulvinar nam lobortis senectus massa. Urna odio pellentesque porta donec iaculis mi fringilla. Neque congue vestibulum in enim. Elit id sit mauris erat sed in natoque. Amet vel nunc sed porttitor.</p>
+        </article>
     </section>
 
-    <section class="cv section" id="cv" aria-labelledby="cv-title" lang="en">
+    <section class="cv section" id="about" aria-labelledby="about-title">
       <div class="section__inner cv__grid">
-        <h2 class="cv__title text-link-lg" id="cv-title">CV</h2>
+        <h2 class="cv__title text-link-lg" id="about-title">About</h2>
         <div class="cv__portrait media">
-          <img src="images/cv-portrait.jpg" alt="Ingrid sitter på en matta bland växtfärgade textilier, stolar och en radio" width="640" height="800" loading="lazy" decoding="async">
+          <img src="images/cv-portrait.jpg" alt="Ingrid sitting on a rug among plant-dyed textiles, chairs and a radio" width="640" height="800" loading="lazy" decoding="async">
         </div>
         <div class="cv__text text-body">
           <p>I'm Ingrid Öberg, a digital designer based in Gothenburg, with a background in multi&shy;disciplinary design. I move between the hands-on and the digital, from illustration and printed matter to interfaces and interactive work.</p>
-          <p>I studied at HDK-Valand, where I focused on publication design, illustration and natural plant dyeing. Working with paper, ink and plant-based colour taught me to care about material, process and the small details that make something feel considered. I'm now training as a Digital Designer at Yrgo, and I bring that same curiosity to digital products.</p>
+          <p>I studied at HDK-Valand, where I focused on publication design, illustration and natural plant dyeing. Working with paper, textiles and plant-based colour taught me to care about material, process and the small details that make something feel considered. I'm now training as a Digital Designer at Yrgo, and I bring that same curiosity to digital products, often through illustrative details and motion.</p>
         </div>
         <div class="cv__group cv__group--education">
           <h3 class="cv__group-title text-subheading">Education</h3>
@@ -261,8 +284,8 @@
         <div class="cv__group cv__group--experience">
           <h3 class="cv__group-title text-subheading">Experience</h3>
           <ul class="cv__group-list text-body" role="list">
-            <li>Praktik, F&amp;B Happy (2024)</li>
-            <li>Uppdrag för IVL (2025)</li>
+            <li>Internship, F&amp;B Happy (2024)</li>
+            <li>Freelance project, IVL (2025)</li>
             <li>Design Assistant, Sveriges Kortfilmfestival (2026)</li>
           </ul>
         </div>
@@ -275,12 +298,12 @@
           </ul>
         </div>
         <div class="cv__wide media">
-          <img src="images/cv-wide.jpg" alt="Person i bruna byxor lutar sig mot en stol framför hängande, växtfärgade textilier" width="736" height="491" loading="lazy" decoding="async">
+          <img src="images/cv-wide.jpg" alt="Person in brown trousers leaning on a chair in front of hanging plant-dyed textiles" width="736" height="491" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact" aria-labelledby="contact-title" lang="en">
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
       <div class="section__inner contact__grid">
         <h2 class="contact__title text-link-lg" id="contact-title">Contact</h2>
         <p class="contact__item contact__item--email text-body">
@@ -292,11 +315,11 @@
           <a class="contact__link" href="https://www.instagram.com/ingrid_oberg/">@ingrid_oberg</a>
         </p>
         <div class="contact__illustration media">
-          <img src="images/contact-illustration.png" alt="Teckning av en snigel som bär ett kuvert" width="736" height="491" loading="lazy" decoding="async">
+          <img src="images/contact-illustration.png" alt="Drawing of a snail carrying an envelope" width="736" height="491" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
   </main>
-  <script src="js/hover.js?v=20261130" defer></script>
+  <script src="js/hover.js?v=20261201" defer></script>
 </body>
 </html>
