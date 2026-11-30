@@ -17,6 +17,7 @@
   --color-border: #1d1c1a;    /* border/primary */
   --color-text: #000000;
   --color-placeholder: #d9d9d9;
+  --color-text-list: rgba(0, 0, 0, 0.89);
 
   /* Typsnitt */
   --font-primary: "PP Neue Machina", system-ui, sans-serif;
@@ -47,6 +48,12 @@
 
   /* Mobil */
   --logo-size: 5.875rem;      /* 94 */
+
+  /* Desktop */
+  --sidebar-width: 40%;       /* 576 / 1440 */
+  --sidebar-gutter: 2.25rem; /* 36 – luft mellan innehåll och lodrät linje (544 = 507 + 36 + 1 px linje) */
+  --nav-row-padding: 0.75rem; /* 12 */
+  --project-gap: 3.25rem;     /* 52 – mellan år och titel */
 
   /* Linjer */
   --border-width: 1px;

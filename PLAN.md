@@ -64,7 +64,7 @@ Varje steg avslutas med en commit och en avstämning med dig.
    - Ingen layout ännu, så att innehåll och ordning kan granskas först.
 4. **Mobillayout (375)** – klart
    - Exakt efter mobilframen: header, meny, galleri, CV och kontakt.
-5. **Desktoplayout (1440)**
+5. **Desktoplayout (1440)** – klart
    - Tvåkolumnsgrid 576/864 och lodrät avdelare.
    - Galleriets två kolumner, CV-blocket och kontakt.
 6. **Mellanstorlekar**
@@ -86,3 +86,5 @@ Varje steg avslutas med en commit och en avstämning med dig.
 5. **Projektlistan:** ska raderna vara länkar (till framtida case-sidor) eller bara text i den här versionen?
 6. **Loggan** är en grå platshållare. Ska den vara kvar tills vidare?
 7. **Bilder som inte fyller sin ram i Figma:** gallery-02 (kläderna), gallery-08 (vinylen) och gallery-10 (Svinnbra recept) har vita kanter inom sin ram. Är det avsiktligt?
+8. **Contact-texten på desktop:** textrutan i Figma är 78 px hög men texten är 130 px. På webben tar texten sin riktiga höjd, så illustrationen hamnar 52 px längre ner än i Figma. Sätt textrutan till "Hug" i Figma så stämmer de överens.
+9. **Vänsterkolumnens höjd:** i Figma är den 972 px. På webben följer den fönsterhöjden (100svh) så att den lodräta linjen alltid når ner till fönsterkanten.

@@ -182,3 +182,136 @@ html {
   grid-row: 3;
   aspect-ratio: 6 / 4;
 }
+
+/* =========================================================
+   Desktop – följer desktopframen (1440 px, node 183:2935)
+   ========================================================= */
+
+@media (min-width: 64em) {
+  html {
+    scroll-padding-top: 0;
+  }
+
+  body {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  /* ---------- Vänsterkolumn ---------- */
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    flex: 0 0 calc(var(--sidebar-width) - var(--grid-margin));
+    height: 100vh;
+    height: 100svh;
+    margin-left: var(--grid-margin);
+    overflow-y: auto;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "logo     nav"
+      "intro    intro"
+      "projects projects";
+    align-content: start;
+    gap: 0;
+    padding: var(--grid-gap) var(--sidebar-gutter) var(--grid-gap) 0;
+    border-right: var(--border);
+  }
+
+  .site-header__logo {
+    --logo-size: 1.5rem; /* 24 */
+    margin-block: var(--nav-row-padding);
+  }
+
+  .site-nav {
+    justify-self: end;
+    margin-right: 0.1875rem; /* 3 – menyn slutar på 504 av 507 i Figma */
+    border: 0;
+  }
+
+  .site-nav__list {
+    gap: var(--grid-gap);
+    padding: var(--nav-row-padding) 0;
+  }
+
+  .intro {
+    padding-block: var(--nav-row-padding);
+    border-top: var(--border);
+  }
+
+  /* Projektlista */
+  .projects {
+    display: block;
+    grid-area: projects;
+    margin-top: var(--grid-gap);
+  }
+
+  .project-list {
+    /* I Figma är raderna 487,6 px breda, vänsterställda i 507 px */
+    width: calc(100% - 1.2134rem);
+    color: var(--color-text-list);
+  }
+
+  .project-list__item {
+    display: flex;
+    align-items: center;
+    padding-block: var(--nav-row-padding);
+    border-top: var(--border);
+    white-space: nowrap;
+  }
+
+  .project-list__item:last-child {
+    border-bottom: var(--border);
+  }
+
+  .project-list__title {
+    margin-left: var(--project-gap);
+  }
+
+  .project-list__category {
+    margin-left: auto;
+  }
+
+  /* ---------- Högerkolumn ---------- */
+
+  .site-main {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  /* ---------- CV ---------- */
+
+  .section__inner {
+    --text-block-min-height: 15rem; /* 240 */
+  }
+
+  .cv__title {
+    grid-column: 1 / span 2;
+  }
+
+  .cv__text {
+    grid-column: 1 / span 6;
+    grid-row: 2;
+  }
+
+  /* Desktop: Tools, Clients / Hobbies, Education */
+  .cv__group--tools     { grid-row: 3; }
+  .cv__group--clients   { grid-row: 3; }
+  .cv__group--hobbies   { grid-column: 1 / span 6; grid-row: 4; }
+  .cv__group--education { grid-column: 7 / span 6; grid-row: 4; }
+
+  .cv__wide {
+    grid-row: 5;
+  }
+
+  /* ---------- Contact ---------- */
+
+  .contact__text {
+    min-height: 0;
+  }
+
+  .contact__illustration {
+    grid-column: 1 / -1;
+  }
+}
