@@ -63,6 +63,17 @@ html {
   display: none;
 }
 
+/* Låga skärmar (t.ex. mobil i liggande läge): headern skulle ta för stor del av skärmen */
+@media (max-width: 63.99em) and (max-height: 31.25em) {
+  html {
+    scroll-padding-top: 0;
+  }
+
+  .site-header {
+    position: static;
+  }
+}
+
 /* ---------- Galleri ---------- */
 
 .gallery {
@@ -313,5 +324,17 @@ html {
 
   .contact__illustration {
     grid-column: 1 / -1;
+  }
+}
+
+/* =========================================================
+   Bredare än designen (1440 px): layouten centreras och
+   växer inte vidare
+   ========================================================= */
+
+@media (min-width: 90em) {
+  body {
+    max-width: var(--design-size);
+    margin-inline: auto;
   }
 }

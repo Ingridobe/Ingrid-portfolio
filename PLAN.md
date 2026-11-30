@@ -67,9 +67,11 @@ Varje steg avslutas med en commit och en avstämning med dig.
 5. **Desktoplayout (1440)** – klart
    - Tvåkolumnsgrid 576/864 och lodrät avdelare.
    - Galleriets två kolumner, CV-blocket och kontakt.
-6. **Mellanstorlekar**
+6. **Mellanstorlekar** – klart
    - Flytande skalning mellan 375 och 1440, och beteende över 1440.
    - Kontroll på 768 och 1024.
+   - Gjort: testat 320–2560 px utan horisontell scroll. Brytpunkt till desktop vid 1024 px (64em).
+     Över 1440 px centreras layouten i 1440 px. Headern på mobil är inte sticky på låga skärmar (under 500 px höjd).
 7. **Detaljer och tillgänglighet**
    - Hover- och fokuslägen, smooth scroll till ankare och alt-texter.
    - Kontrast, `prefers-reduced-motion` och HTML-validering.
