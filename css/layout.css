@@ -1,0 +1,184 @@
+/*
+  Layout – mobile first.
+  Basstilarna nedan följer mobilframen (375 px, node 183:4665).
+  Desktop (1440 px, node 183:2935) läggs till i en media query i steg 5.
+*/
+
+html {
+  /* Ankarlänkar ska inte hamna under den sticky headern */
+  scroll-padding-top: 12rem;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: var(--logo-size) minmax(0, 1fr);
+  grid-template-areas:
+    "logo intro"
+    "nav  nav";
+  gap: var(--grid-gap);
+  padding: var(--grid-gap);
+  background-color: var(--color-bg);
+}
+
+.site-header__logo {
+  grid-area: logo;
+  display: block;
+  width: var(--logo-size);
+  height: var(--logo-size);
+}
+
+.logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-placeholder);
+}
+
+.intro {
+  grid-area: intro;
+}
+
+/* Meny */
+.site-nav {
+  grid-area: nav;
+  border-top: var(--border);
+  border-bottom: var(--border);
+}
+
+.site-nav__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: var(--grid-gap);
+  white-space: nowrap;
+}
+
+/* Projektlistan finns bara i desktopdesignen */
+.projects {
+  display: none;
+}
+
+/* ---------- Galleri ---------- */
+
+.gallery {
+  padding: var(--grid-margin);
+}
+
+.gallery__grid {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--grid-gap);
+}
+
+.gallery__column {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: var(--grid-gap);
+  min-width: 0;
+}
+
+.gallery__item img {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Sektioner (CV, Contact) ---------- */
+
+.section {
+  padding: var(--grid-margin);
+}
+
+.section__inner {
+  /* Textblocken har fast höjd i Figma (223 px på mobil) */
+  --text-block-min-height: 13.9375rem;
+
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--grid-gap-md);
+  align-items: start;
+  padding: var(--space-section-y) var(--grid-margin);
+  border-top: var(--border);
+}
+
+/* Bildramar med fast proportion – bilden får inte påverka radhöjden */
+.media {
+  position: relative;
+  overflow: hidden;
+}
+
+.media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- CV ---------- */
+
+.cv__title {
+  grid-column: 1 / span 6;
+  grid-row: 1;
+}
+
+.cv__portrait {
+  grid-column: 7 / span 6;
+  grid-row: 1 / span 2;
+  aspect-ratio: 4 / 5;
+}
+
+.cv__text {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  min-height: var(--text-block-min-height);
+}
+
+.cv__group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-group);
+}
+
+.cv__group-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-list);
+}
+
+/* Mobil: Tools, Clients / Education, Hobbies */
+.cv__group--tools     { grid-column: 1 / span 6; grid-row: 4; }
+.cv__group--clients   { grid-column: 7 / span 6; grid-row: 4; }
+.cv__group--education { grid-column: 1 / span 6; grid-row: 5; }
+.cv__group--hobbies   { grid-column: 7 / span 6; grid-row: 5; }
+
+.cv__wide {
+  grid-column: 1 / -1;
+  grid-row: 6;
+  aspect-ratio: 6 / 4;
+}
+
+/* ---------- Contact ---------- */
+
+.contact__title {
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+
+.contact__text {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-height: var(--text-block-min-height);
+}
+
+.contact__illustration {
+  grid-column: 1 / span 9;
+  grid-row: 3;
+  aspect-ratio: 6 / 4;
+}

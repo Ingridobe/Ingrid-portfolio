@@ -62,7 +62,7 @@ Varje steg avslutas med en commit och en avstämning med dig.
 3. **HTML-struktur** – klart
    - Semantisk markup för alla sektioner: `header`, `nav`, projektlista som `ol`/`table`, galleri, CV och kontakt.
    - Ingen layout ännu, så att innehåll och ordning kan granskas först.
-4. **Mobillayout (375)**
+4. **Mobillayout (375)** – klart
    - Exakt efter mobilframen: header, meny, galleri, CV och kontakt.
 5. **Desktoplayout (1440)**
    - Tvåkolumnsgrid 576/864 och lodrät avdelare.

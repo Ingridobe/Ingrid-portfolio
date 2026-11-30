@@ -26,7 +26,7 @@
   --grid-columns: 12;                                       /* grid/columns */
   --grid-margin: clamp(1rem, 1rem + (100vw - 375px) * 16 / 1065, 2rem);   /* grid/margin   16 → 32 */
   --grid-gap: clamp(1rem, 1rem + (100vw - 375px) * 16 / 1065, 2rem);      /* grid/gap      16 → 32 */
-  --grid-gap-md: 5rem;                                      /* grid/gap md   80 (desktop) */
+  --grid-gap-md: clamp(2.5rem, 2.5rem + (100vw - 375px) * 40 / 1065, 5rem); /* grid/gap md 40 → 80 */
   --design-size: 1440px;                                    /* grid/design-size */
 
   /* Textstorlekar */
@@ -39,6 +39,14 @@
   /* Radavstånd */
   --leading-body: 1.3;
   --leading-tight: 1;
+
+  /* Avstånd i komponenter (fasta i båda designerna) */
+  --space-section-y: 2rem;    /* 32 – padding i CV/Contact */
+  --space-group: 1rem;        /* 16 – rubrik till lista */
+  --space-list: 0.5rem;       /* 8  – mellan listrader */
+
+  /* Mobil */
+  --logo-size: 5.875rem;      /* 94 */
 
   /* Linjer */
   --border-width: 1px;
