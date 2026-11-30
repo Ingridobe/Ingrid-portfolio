@@ -362,26 +362,31 @@ body:has(#filter-publications:checked) .gallery__set--publications {
   }
 
   .project-list__item {
-    display: flex;
-    align-items: center;
-    padding-block: var(--nav-row-padding);
+    display: grid;
+    /* år | titel | kategori – kategorin får högst 32 % och bryts hellre än titeln när kolumnen är smal */
+    grid-template-columns: auto minmax(0, 1fr) fit-content(32%);
+    align-items: start;
+    /* 12 px luft – minus det extra radavståndet nedan, så en rad blir 37 px som i Figma */
+    padding-block: calc(var(--nav-row-padding) - 0.09375rem);
     border-top: var(--border);
-    white-space: nowrap;
+    line-height: 1.25; /* luft om en titel bryts på två rader */
   }
 
   .project-list__item:last-child {
     border-bottom: var(--border);
   }
 
+  .project-list__year {
+    white-space: nowrap;
+  }
+
   .project-list__title {
     margin-left: var(--project-gap);
-    overflow: hidden;
-    text-overflow: ellipsis;
   }
 
   .project-list__category {
-    margin-left: auto;
     padding-left: 1rem;
+    text-align: right;
   }
 
   /* ---------- Högerkolumn ---------- */
