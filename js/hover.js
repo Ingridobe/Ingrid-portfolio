@@ -1,5 +1,6 @@
 /*
   Hover-media: videor och GIF:ar spelar när man hovrar.
+  Videor med data-autoplay spelar hela tiden (när de syns på skärmen).
   Bilden i HTML är stillbilden. Rörligt material läggs i images/media/
   och kopplas med data-attribut:
     data-video="images/media/namn.mp4"  på .gallery__item
@@ -25,27 +26,52 @@
     }
   }
 
-  // Videor i galleriet
-  document.querySelectorAll('[data-video]').forEach(function (item) {
+  // Videor som spelar hela tiden (data-autoplay) – pausas när de inte syns
+  var autoItems = document.querySelectorAll('[data-video][data-autoplay]');
+  var observer = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var v = entry.target.querySelector('video');
+      if (!v) return;
+      if (entry.isIntersecting) {
+        var p = v.play();
+        if (p && p.then) p.then(function () { entry.target.classList.add('is-playing'); }).catch(function () {});
+      } else {
+        v.pause();
+      }
+    });
+  }, { rootMargin: '200px' }) : null;
+
+  autoItems.forEach(function (item) {
+    var video = createVideo(item);
+    video.autoplay = true;
+    if (observer) observer.observe(item);
+    else video.play().then(function () { item.classList.add('is-playing'); }).catch(function () {});
+  });
+
+  function createVideo(item) {
+    var video = document.createElement('video');
+    video.className = 'gallery__video';
+    video.src = item.getAttribute('data-video');
+    video.muted = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.preload = 'auto';
+    video.setAttribute('aria-hidden', 'true');
+    video.addEventListener('error', function () {
+      video.remove();
+      item.classList.remove('is-playing');
+      item.removeAttribute('data-video');
+    });
+    item.appendChild(video);
+    return video;
+  }
+
+  // Videor i galleriet som spelar vid hover
+  document.querySelectorAll('[data-video]:not([data-autoplay])').forEach(function (item) {
     var video = null;
 
     function start() {
-      if (!video) {
-        video = document.createElement('video');
-        video.className = 'gallery__video';
-        video.src = item.getAttribute('data-video');
-        video.muted = true;
-        video.loop = true;
-        video.playsInline = true;
-        video.preload = 'auto';
-        video.setAttribute('aria-hidden', 'true');
-        video.addEventListener('error', function () {
-          video.remove();
-          video = null;
-          item.removeAttribute('data-video');
-        });
-        item.appendChild(video);
-      }
+      if (!video) video = createVideo(item);
       var playing = video.play();
       if (playing && playing.then) {
         playing.then(function () { item.classList.add('is-playing'); }).catch(function () {});

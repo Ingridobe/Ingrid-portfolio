@@ -395,6 +395,12 @@ body:has(#filter-publications:checked) .gallery__set--publications {
     transition: opacity 0.15s ease, visibility 0.15s;
   }
 
+  /* Fröpåsens GIF har annan proportion än rutan – fyll rutan på grå bakgrund som i Figma */
+  .project-list__preview--cover {
+    object-fit: cover;
+    background-color: var(--color-placeholder);
+  }
+
   .project-list__item:hover .project-list__preview {
     opacity: 1;
     visibility: visible;
@@ -489,7 +495,8 @@ body:has(#filter-publications:checked) .gallery__set--publications {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover;          /* Figma: Fill */
+  background-color: var(--video-bg, #ebebeb);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s ease;
@@ -497,4 +504,8 @@ body:has(#filter-publications:checked) .gallery__set--publications {
 
 .gallery__item.is-playing .gallery__video {
   opacity: 1;
+}
+
+.gallery__item[data-fit="contain"] .gallery__video {
+  object-fit: contain;        /* Figma: Fit – hela videon syns */
 }
