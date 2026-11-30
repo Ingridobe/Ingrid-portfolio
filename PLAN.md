@@ -31,10 +31,10 @@ Källa: Figma-filen **portfolio**, sidan *Startpage*
 | text/link-lg | 64 | `--text-link-lg` (lh 1) |
 | List_text | IBM Plex Sans 12 | `--text-list` (lh 1) |
 
-Typsnitt: **PP Neue Machina Inktrap Regular** för rubriker, brödtext och länkar, och **IBM Plex Sans Regular** för projektlistan.
+Typsnitt: **IBM Plex Sans Regular** för allt. Figma använder PP Neue Machina Inktrap Regular för rubriker, brödtext och länkar, men det är bytt eftersom licensen inte tillåter publicering på webben utan webblicens.
 Mobilvärden (375): grid/margin 16, grid/gap 16, text/body 16, text/link 16, text/subheading 24, text/link-lg 40.
 Tokens skalar linjärt med `clamp()` mellan 375 och 1440, så de stämmer exakt vid båda designbredderna.
-PP Neue Machina ligger självhostad som woff i `fonts/`. IBM Plex Sans laddas tills vidare från Google Fonts.
+IBM Plex Sans laddas från Google Fonts. PP Neue Machina ligger kvar lokalt i `fonts/` men är inte med i git.
 
 ## Sidans struktur
 
@@ -81,7 +81,7 @@ Varje steg avslutas med en commit och en avstämning med dig.
 
 ## Öppna frågor (tas upp i respektive steg)
 
-1. **Typsnitt:** PP Neue Machina är ett kommersiellt typsnitt från Pangram Pangram. Har du licens och typsnittsfilerna (woff2/otf)? IBM Plex Sans är fritt och kan självhostas.
+1. **Typsnitt:** PP Neue Machina är utbytt mot IBM Plex Sans i väntan på svar från Pangram Pangram om webbanvändning. Typsnittsfilen finns kvar i git-historiken (steg 1–6) och behöver rensas innan repot publiceras.
 2. **Mobil Contact:** rubriken i mobilframens kontaktsektion är "CV". Ska det stå "Contact"?
 3. **Mobilgalleriet** har fortfarande exempelbilderna. Antagande: mobil visar samma bilder och ordning som desktop, i två kolumner.
 4. **Vänsterkolumnen på desktop:** ska den vara sticky, dvs. ligga kvar när man scrollar galleriet, eller scrolla med sidan?

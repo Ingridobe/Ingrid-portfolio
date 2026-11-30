@@ -1,13 +1,4 @@
-/* Typsnitt */
-@font-face {
-  font-family: "PP Neue Machina";
-  src: url("../fonts/PPNeueMachina-InktrapRegular.woff") format("woff");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* IBM Plex Sans laddas från Google Fonts i index.html */
+/* Typsnitt: IBM Plex Sans laddas från Google Fonts i index.html */
 
 body {
   font-family: var(--font-primary);
@@ -20,28 +11,28 @@ body {
 
 /* Textstilar från Figma */
 
-/* Body – PP Neue Machina Inktrap Regular, text/body, lh 1.3 */
+/* Body – IBM Plex Sans Regular (i Figma: PP Neue Machina), text/body, lh 1.3 */
 .text-body {
   font-family: var(--font-primary);
   font-size: var(--text-body);
   line-height: var(--leading-body);
 }
 
-/* Link S – PP Neue Machina Inktrap Regular, text/link, lh 1 */
+/* Link S – IBM Plex Sans Regular (i Figma: PP Neue Machina), text/link, lh 1 */
 .text-link {
   font-family: var(--font-primary);
   font-size: var(--text-link);
   line-height: var(--leading-tight);
 }
 
-/* Subheading – PP Neue Machina Inktrap Regular, text/subheading, lh 1.3 */
+/* Subheading – IBM Plex Sans Regular (i Figma: PP Neue Machina), text/subheading, lh 1.3 */
 .text-subheading {
   font-family: var(--font-primary);
   font-size: var(--text-subheading);
   line-height: var(--leading-body);
 }
 
-/* Link L – PP Neue Machina Inktrap Regular, text/link-lg, lh 1 */
+/* Link L – IBM Plex Sans Regular (i Figma: PP Neue Machina), text/link-lg, lh 1 */
 .text-link-lg {
   font-family: var(--font-primary);
   font-size: var(--text-link-lg);

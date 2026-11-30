@@ -20,7 +20,7 @@
   --color-text-list: rgba(0, 0, 0, 0.89);
 
   /* Typsnitt */
-  --font-primary: "PP Neue Machina", system-ui, sans-serif;
+  --font-primary: "IBM Plex Sans", system-ui, sans-serif; /* ersätter PP Neue Machina, se PLAN.md */
   --font-list: "IBM Plex Sans", system-ui, sans-serif;
 
   /* Grid */
