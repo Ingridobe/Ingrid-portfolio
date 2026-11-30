@@ -208,6 +208,9 @@ body:has(#filter-printed-matter:checked) .gallery__set--printed-matter {
   display: none;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--grid-gap);
+  /* Galleriets luft ovanför räknas med när sidan scrollar till projektet,
+     så att innehållet inte hoppar upp när man klickar */
+  scroll-margin-top: var(--grid-margin);
 }
 
 .project:target {
@@ -226,6 +229,14 @@ body:has(.project:target) .gallery__set {
   padding-block: var(--nav-row-padding, 0.75rem);
   border-bottom: var(--border-width) solid var(--color-text);
   color: var(--color-text);
+}
+
+@media (min-width: 64em) {
+  /* Lika hög som raden med logga och meny (logga 24 + luft 12 + 12),
+     så att linjen hamnar i linje med linjen under menyn */
+  .project__header {
+    min-height: calc(1.5rem + 2 * var(--nav-row-padding) + var(--border-width));
+  }
 }
 
 .project__back {
